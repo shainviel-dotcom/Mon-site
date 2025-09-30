@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ExternalLink, Plus, Loader2 } from 'lucide-react';
+import { ExternalLink, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import axios from 'axios';
 
@@ -29,10 +29,6 @@ const WorkdesignPage = () => {
   useEffect(() => {
     fetchProjects();
   }, []);
-
-  const handleAdminAccess = () => {
-    toast.info('Fonctionnalité d\'administration en développement');
-  };
 
   const handleViewSite = (url) => {
     if (url && url !== 'https://example.com') {
@@ -83,21 +79,6 @@ const WorkdesignPage = () => {
             Découvrez mes créations de sites web. Chaque projet est unique et conçu 
             pour répondre aux besoins spécifiques de mes clients professionnels.
           </p>
-        </div>
-
-        {/* Admin Section - You can add projects here */}
-        <div className="bg-card border border-border-medium rounded-lg p-8 mb-12 text-center">
-          <div className="text-primary mb-4">
-            <Plus className="w-12 h-12 mx-auto" />
-          </div>
-          <h3 className="heading-2 text-lg mb-4">Espace Administrateur</h3>
-          <p className="body-medium mb-6">
-            Cette section vous permettra d'ajouter, modifier et gérer vos projets de sites web.
-            Connectez-vous à votre interface d'administration pour commencer.
-          </p>
-          <button className="btn-primary" onClick={handleAdminAccess}>
-            Accéder à l'administration
-          </button>
         </div>
 
         {/* Projects Grid */}
@@ -179,7 +160,7 @@ const WorkdesignPage = () => {
           </div>
         )}
 
-        {/* Empty State Message */}
+        {/* Footer message */}
         <div className="text-center mt-16">
           <p className="body-medium">
             Plus de projets à venir... Revenez bientôt pour découvrir mes nouvelles créations !

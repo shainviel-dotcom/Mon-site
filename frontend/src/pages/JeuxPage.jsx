@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Play, Download, Plus, Star, Loader2 } from 'lucide-react';
+import { Play, Download, Star, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import axios from 'axios';
 
@@ -29,10 +29,6 @@ const JeuxPage = () => {
   useEffect(() => {
     fetchGames();
   }, []);
-
-  const handleAddGame = () => {
-    toast.info('Fonctionnalité d\'ajout en développement');
-  };
 
   const handlePlayGame = (playUrl, title) => {
     if (playUrl && !playUrl.startsWith('/games/')) {
@@ -107,21 +103,6 @@ const JeuxPage = () => {
             Collection de jeux vidéos simples et amusants. Des puzzles aux jeux d'action, 
             découvrez mes créations ludiques conçues pour divertir et défier.
           </p>
-        </div>
-
-        {/* Admin Section - You can add games here */}
-        <div className="bg-card border border-border-medium rounded-lg p-8 mb-12 text-center">
-          <div className="text-primary mb-4">
-            <Plus className="w-12 h-12 mx-auto" />
-          </div>
-          <h3 className="heading-2 text-lg mb-4">Espace Créateur</h3>
-          <p className="body-medium mb-6">
-            Cette section vous permettra d'ajouter, modifier et gérer vos jeux vidéos.
-            Téléchargez vos créations et partagez-les avec votre audience.
-          </p>
-          <button className="btn-primary" onClick={handleAddGame}>
-            Ajouter un nouveau jeu
-          </button>
         </div>
 
         {/* Games Grid */}
@@ -230,7 +211,7 @@ const JeuxPage = () => {
           </button>
         </div>
 
-        {/* Empty State Message */}
+        {/* Footer message */}
         <div className="text-center mt-16">
           <p className="body-medium">
             D'autres jeux sont en développement... Revenez bientôt pour de nouvelles aventures !

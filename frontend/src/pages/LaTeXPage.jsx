@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Download, FileText, Plus, Eye, Loader2 } from 'lucide-react';
+import { Download, FileText, Eye, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import axios from 'axios';
 
@@ -29,10 +29,6 @@ const LaTeXPage = () => {
   useEffect(() => {
     fetchTemplates();
   }, []);
-
-  const handleAddTemplate = () => {
-    toast.info('Fonctionnalité d\'ajout en développement');
-  };
 
   const handleDownloadTemplate = async (template) => {
     try {
@@ -123,21 +119,6 @@ const LaTeXPage = () => {
             Templates LaTeX professionnels et services de mise en page pour thèses, mémoires 
             et rapports académiques. Qualité typographique et respect des normes universitaires.
           </p>
-        </div>
-
-        {/* Admin Section - You can add templates here */}
-        <div className="bg-card border border-border-medium rounded-lg p-8 mb-12 text-center">
-          <div className="text-primary mb-4">
-            <Plus className="w-12 h-12 mx-auto" />
-          </div>
-          <h3 className="heading-2 text-lg mb-4">Espace Templates</h3>
-          <p className="body-medium mb-6">
-            Cette section vous permettra d'ajouter, modifier et gérer vos templates LaTeX.
-            Organisez votre collection et facilitez l'accès à vos clients.
-          </p>
-          <button className="btn-primary" onClick={handleAddTemplate}>
-            Ajouter un template
-          </button>
         </div>
 
         {/* Templates Grid */}
@@ -277,7 +258,7 @@ const LaTeXPage = () => {
           </button>
         </div>
 
-        {/* Empty State Message */}
+        {/* Footer message */}
         <div className="text-center mt-16">
           <p className="body-medium">
             Plus de templates et services à venir... Revenez bientôt pour découvrir les nouveautés !
