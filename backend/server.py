@@ -585,6 +585,9 @@ async def seed_database():
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Failed to seed database: {str(e)}")
 
+# Include the router in the main app
+app.include_router(api_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
