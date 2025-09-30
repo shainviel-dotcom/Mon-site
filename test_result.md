@@ -273,10 +273,11 @@ metadata:
 
 test_plan:
   current_focus:
-    - "API Contact Form Submission"
     - "Contact Form Integration"
-    - "API Projects CRUD"
+    - "Homepage with Featured Content"
     - "Workdesign Portfolio Page"
+    - "Games Portfolio Page"
+    - "LaTeX Templates Page"
   stuck_tasks: []
   test_all: true
   test_priority: "high_first"
