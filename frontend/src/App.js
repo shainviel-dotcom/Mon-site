@@ -10,6 +10,7 @@ import WorkdesignPage from "./pages/WorkdesignPage";
 import JeuxPage from "./pages/JeuxPage";
 import LaTeXPage from "./pages/LaTeXPage";
 import ContactPage from "./pages/ContactPage";
+import AdminPage from "./pages/AdminPage";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -32,17 +33,27 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <div className="min-h-screen bg-page text-primary">
-          <Header />
-          <main>
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/workdesign" element={<WorkdesignPage />} />
-              <Route path="/jeux" element={<JeuxPage />} />
-              <Route path="/latex" element={<LaTeXPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-            </Routes>
-          </main>
-          <Footer />
+          <Routes>
+            {/* Admin route - no header/footer */}
+            <Route path="/admin-secret-shain85" element={<AdminPage />} />
+            
+            {/* Public routes with header/footer */}
+            <Route path="*" element={
+              <>
+                <Header />
+                <main>
+                  <Routes>
+                    <Route path="/" element={<HomePage />} />
+                    <Route path="/workdesign" element={<WorkdesignPage />} />
+                    <Route path="/jeux" element={<JeuxPage />} />
+                    <Route path="/latex" element={<LaTeXPage />} />
+                    <Route path="/contact" element={<ContactPage />} />
+                  </Routes>
+                </main>
+                <Footer />
+              </>
+            } />
+          </Routes>
           <Toaster />
         </div>
       </BrowserRouter>
