@@ -1,8 +1,19 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Globe, Gamepad2, FileText } from 'lucide-react';
+import { ArrowRight, Check, Globe, Gamepad2, FileText, Loader2 } from 'lucide-react';
+import axios from 'axios';
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const HomePage = () => {
+  const [featuredContent, setFeaturedContent] = useState({
+    projects: [],
+    games: [],
+    templates: []
+  });
+  const [loading, setLoading] = useState(true);
+
   const services = [
     {
       icon: <Globe className="w-8 h-8" />,
@@ -46,6 +57,31 @@ const HomePage = () => {
       features: ["Tout de la mise en page simple", "Création de figures", "Graphiques personnalisés", "Design avancé"]
     }
   ];
+
+  const fetchFeaturedContent = async () => {
+    try {
+      setLoading(true);
+      const [projectsRes, gamesRes, templatesRes] = await Promise.all([
+        axios.get(`${API}/projects`),
+        axios.get(`${API}/games`),
+        axios.get(`${API}/latex-templates`)
+      ]);
+
+      setFeaturedContent({
+        projects: projectsRes.data.filter(p => p.featured).slice(0, 2),
+        games: gamesRes.data.filter(g => g.featured).slice(0, 2),
+        templates: templatesRes.data.filter(t => t.featured).slice(0, 2)
+      });
+    } catch (error) {
+      console.error('Failed to fetch featured content:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchFeaturedContent();
+  }, []);
 
   return (
     <div className="min-h-screen">
@@ -98,8 +134,105 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* Featured Content Section */}
+      {!loading && (featuredContent.projects.length > 0 || featuredContent.games.length > 0 || featuredContent.templates.length > 0) && (
+        <section className="py-20 bg-page">
+          <div className="container-custom">
+            <h2 className="heading-1 text-center mb-12">Projets en Vedette</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Featured Projects */}
+              {featuredContent.projects.map((project) => (
+                <div key={`project-${project.id}`} className="portfolio-card fade-in-up">
+                  <div className="relative overflow-hidden">
+                    <img
+                      src={project.image_url}
+                      alt={project.title}
+                      className="w-full h-40 object-cover"
+                    />
+                    <div className="absolute top-2 right-2">
+                      <span className="px-2 py-1 bg-brand-primary text-text-inverse rounded text-xs font-semibold">
+                        Site Web
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-semibold text-primary mb-2">{project.title}</h3>
+                    <p className="text-secondary text-sm mb-3">{project.description}</p>
+                    <Link to="/workdesign" className="text-primary text-sm hover:underline">
+                      Voir le portfolio →
+                    </Link>
+                  </div>
+                </div>
+              ))}
+
+              {/* Featured Games */}
+              {featuredContent.games.map((game) => (
+                <div key={`game-${game.id}`} className="portfolio-card fade-in-up">
+                  <div className="relative overflow-hidden">
+                    <img
+                      src={game.image_url}
+                      alt={game.title}
+                      className="w-full h-40 object-cover"
+                    />
+                    <div className="absolute top-2 right-2">
+                      <span className="px-2 py-1 bg-secondary-olive text-text-primary rounded text-xs font-semibold">
+                        Jeu
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-semibold text-primary mb-2">{game.title}</h3>
+                    <p className="text-secondary text-sm mb-3">{game.description}</p>
+                    <Link to="/jeux" className="text-primary text-sm hover:underline">
+                      Voir les jeux →
+                    </Link>
+                  </div>
+                </div>
+              ))}
+
+              {/* Featured Templates */}
+              {featuredContent.templates.map((template) => (
+                <div key={`template-${template.id}`} className="portfolio-card fade-in-up">
+                  <div className="relative overflow-hidden">
+                    <img
+                      src={template.image_url}
+                      alt={template.title}
+                      className="w-full h-40 object-cover"
+                    />
+                    <div className="absolute top-2 right-2">
+                      <span className="px-2 py-1 bg-secondary-yellow text-text-inverse rounded text-xs font-semibold">
+                        LaTeX
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-semibold text-primary mb-2">{template.title}</h3>
+                    <p className="text-secondary text-sm mb-3">{template.description}</p>
+                    <Link to="/latex" className="text-primary text-sm hover:underline">
+                      Voir les templates →
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Loading State for Featured Content */}
+      {loading && (
+        <section className="py-20 bg-page">
+          <div className="container-custom">
+            <div className="flex justify-center items-center h-32">
+              <Loader2 className="w-8 h-8 animate-spin text-primary" />
+              <span className="ml-3 text-primary">Chargement des projets vedettes...</span>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Pricing Section */}
-      <section className="py-20 bg-page">
+      <section className="py-20 bg-card">
         <div className="container-custom">
           <h2 className="heading-1 text-center mb-12">Mes Honoraires</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -129,7 +262,7 @@ const HomePage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-card">
+      <section className="py-20 bg-page">
         <div className="container-custom text-center">
           <h2 className="heading-1 mb-6">Prêt à commencer ?</h2>
           <p className="body-large mb-8 max-w-2xl mx-auto">

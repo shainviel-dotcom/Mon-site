@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Clock } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Clock, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
+import axios from 'axios';
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
@@ -35,20 +39,22 @@ const ContactPage = () => {
     setIsSubmitting(true);
 
     try {
-      // Mock form submission - replace with real API call
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      const response = await axios.post(`${API}/contact`, formData);
       
-      toast.success('Message envoyé avec succès ! Je vous répondrai rapidement.');
-      
-      // Reset form
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        service: '',
-        message: ''
-      });
+      if (response.data) {
+        toast.success('Message envoyé avec succès ! Je vous répondrai rapidement.');
+        
+        // Reset form
+        setFormData({
+          name: '',
+          email: '',
+          subject: '',
+          service: '',
+          message: ''
+        });
+      }
     } catch (error) {
+      console.error('Contact form submission error:', error);
       toast.error('Erreur lors de l\'envoi. Veuillez réessayer.');
     } finally {
       setIsSubmitting(false);
@@ -247,7 +253,7 @@ const ContactPage = () => {
               >
                 {isSubmitting ? (
                   <>
-                    <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-text-inverse mr-2"></div>
+                    <Loader2 className="w-4 h-4 animate-spin mr-2" />
                     Envoi en cours...
                   </>
                 ) : (
