@@ -38,17 +38,47 @@ function App() {
             <Route path="/admin-secret-shain85" element={<AdminPage />} />
             
             {/* Public routes with header/footer */}
-            <Route path="*" element={
+            <Route path="/" element={
               <>
                 <Header />
                 <main>
-                  <Routes>
-                    <Route path="/" element={<HomePage />} />
-                    <Route path="/workdesign" element={<WorkdesignPage />} />
-                    <Route path="/jeux" element={<JeuxPage />} />
-                    <Route path="/latex" element={<LaTeXPage />} />
-                    <Route path="/contact" element={<ContactPage />} />
-                  </Routes>
+                  <HomePage />
+                </main>
+                <Footer />
+              </>
+            } />
+            <Route path="/workdesign" element={
+              <>
+                <Header />
+                <main>
+                  <WorkdesignPage />
+                </main>
+                <Footer />
+              </>
+            } />
+            <Route path="/jeux" element={
+              <>
+                <Header />
+                <main>
+                  <JeuxPage />
+                </main>
+                <Footer />
+              </>
+            } />
+            <Route path="/latex" element={
+              <>
+                <Header />
+                <main>
+                  <LaTeXPage />
+                </main>
+                <Footer />
+              </>
+            } />
+            <Route path="/contact" element={
+              <>
+                <Header />
+                <main>
+                  <ContactPage />
                 </main>
                 <Footer />
               </>
