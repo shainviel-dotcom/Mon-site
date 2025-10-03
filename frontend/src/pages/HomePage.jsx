@@ -235,14 +235,18 @@ const HomePage = () => {
       {/* Pricing Section */}
       <section className="py-20 bg-card">
         <div className="container-custom">
-          <h2 className="heading-1 text-center mb-12">Mes Honoraires</h2>
+          <h2 className="heading-1 text-center mb-12">Tarifs Transparents - Mes Honoraires</h2>
+          <p className="text-center body-medium text-secondary mb-12 max-w-3xl mx-auto">
+            <strong>Prix fixes</strong> pour tous vos projets web, jeux vidéos et documents LaTeX. 
+            Qualité professionnelle garantie avec <strong>2 retouches gratuites</strong> incluses.
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {pricingItems.map((item, index) => (
-              <div key={index} className="portfolio-card p-6">
-                <div className="text-center mb-6">
+              <article key={index} className="portfolio-card p-6">
+                <header className="text-center mb-6">
                   <h3 className="heading-2 text-lg mb-2">{item.title}</h3>
-                  <div className="text-primary font-bold text-2xl">{item.price}</div>
-                </div>
+                  <div className="text-primary font-bold text-2xl" itemProp="price">{item.price}</div>
+                </header>
                 <ul className="space-y-3">
                   {item.features.map((feature, featureIndex) => (
                     <li key={featureIndex} className="flex items-start space-x-3">
@@ -251,11 +255,15 @@ const HomePage = () => {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </article>
             ))}
           </div>
           <div className="text-center mt-12">
-            <Link to="/contact" className="btn-primary text-lg px-8 py-4">
+            <Link 
+              to="/contact" 
+              className="btn-primary text-lg px-8 py-4"
+              title="Demander un devis personnalisé gratuit"
+            >
               Demander un devis
             </Link>
           </div>
@@ -265,12 +273,16 @@ const HomePage = () => {
       {/* CTA Section */}
       <section className="py-20 bg-page">
         <div className="container-custom text-center">
-          <h2 className="heading-1 mb-6">Prêt à commencer ?</h2>
+          <h2 className="heading-1 mb-6">Prêt à Créer Votre Site Web ?</h2>
           <p className="body-large mb-8 max-w-2xl mx-auto">
-            Contactez-moi dès aujourd'hui pour discuter de votre projet. 
-            Ensemble, nous créerons quelque chose d'exceptionnel.
+            <strong>Contactez Shain85 dès aujourd'hui</strong> pour discuter de votre projet web. 
+            Ensemble, nous créerons un site qui vous ressemble et convertit vos visiteurs en clients.
           </p>
-          <Link to="/contact" className="btn-primary text-lg px-8 py-4">
+          <Link 
+            to="/contact" 
+            className="btn-primary text-lg px-8 py-4"
+            title="Prendre contact avec Shain85"
+          >
             Prendre contact
           </Link>
         </div>
