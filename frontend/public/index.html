@@ -2,23 +2,108 @@
 <html lang="en">
     <head>
         <meta charset="utf-8" />
+        <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <meta name="description" content="A product of emergent.sh" />
-        <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-        <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-        <title>Emergent | Fullstack App</title>
+        
+        <!-- SEO Meta Tags -->
+        <title>Shain85 - Création de Sites Web Professionnels, Jeux Vidéos et Templates LaTeX</title>
+        <meta name="description" content="Shain85 propose des sites web professionnels (500€-1000€), développement de jeux vidéos simples et mise en page de thèses LaTeX (100€-500€). Création sur mesure avec 2 retouches gratuites." />
+        <meta name="keywords" content="création site web, développement web, jeux vidéos, LaTeX, thèse, mémoire, site professionnel, Shain85, développeur web" />
+        <meta name="author" content="Shain85" />
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://shain85.fr/" />
+        
+        <!-- Open Graph Tags -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Shain85 - Création de Sites Web Professionnels" />
+        <meta property="og:description" content="J'en ai marre des sites naze ! Création de sites web modernes, jeux vidéos et templates LaTeX par un professionnel." />
+        <meta property="og:url" content="https://shain85.fr/" />
+        <meta property="og:site_name" content="Shain85" />
+        <meta property="og:locale" content="fr_FR" />
+        
+        <!-- Twitter Cards -->
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Shain85 - Création de Sites Web Professionnels" />
+        <meta name="twitter:description" content="Sites web professionnels, jeux vidéos et templates LaTeX. Tarifs transparents avec retouches gratuites." />
+        
+        <!-- Local Business Schema -->
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "Shain85",
+          "description": "Création de sites web professionnels, développement de jeux vidéos simples et mise en page de thèses LaTeX",
+          "url": "https://shain85.fr",
+          "telephone": "+33781212625",
+          "email": "estebad.liloan@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "FR"
+          },
+          "priceRange": "100€ - 1000€",
+          "serviceType": [
+            "Développement Web",
+            "Création de Sites Web",
+            "Développement de Jeux Vidéos",
+            "Mise en page LaTeX"
+          ],
+          "areaServed": "France",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services Shain85",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Site professionnel simple",
+                  "description": "Site web responsive avec 2 retouches gratuites"
+                },
+                "price": "500",
+                "priceCurrency": "EUR"
+              },
+              {
+                "@type": "Offer", 
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Site professionnel avec options",
+                  "description": "Site web avancé avec fonctionnalités sur mesure"
+                },
+                "price": "1000",
+                "priceCurrency": "EUR"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service", 
+                  "name": "Mise en page de thèse",
+                  "description": "Formatage professionnel selon normes académiques"
+                },
+                "price": "100",
+                "priceCurrency": "EUR"
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Thèse avec figures graphiques", 
+                  "description": "Mise en page complète avec création de figures"
+                },
+                "price": "500",
+                "priceCurrency": "EUR"
+              }
+            ]
+          }
+        }
+        </script>
+        
+        <meta name="theme-color" content="#d9fb06" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        
+        <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+        <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+        
         <!--
         These two scripts have been added for the testing, please do not edit or remove them
         -->
