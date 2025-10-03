@@ -93,15 +93,15 @@ const HomePage = () => {
               J'en ai marre des sites naze
             </h1>
             <p className="body-large mb-8 max-w-2xl mx-auto">
-              Je propose aux professionnels qu'ils se confient à moi pour créer des sites web modernes, 
-              des jeux vidéos et des documents LaTeX de qualité.
+              Je propose aux professionnels qu'ils se confient à moi pour créer des <strong>sites web modernes</strong>, 
+              des <strong>jeux vidéos</strong> et des <strong>documents LaTeX</strong> de qualité professionnelle.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/contact" className="btn-primary">
+              <Link to="/contact" className="btn-primary" title="Commencer votre projet web">
                 Commencer un projet
                 <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
-              <Link to="/workdesign" className="btn-secondary">
+              <Link to="/workdesign" className="btn-secondary" title="Portfolio de sites web">
                 Voir mes créations
               </Link>
             </div>
@@ -112,13 +112,14 @@ const HomePage = () => {
       {/* Services Section */}
       <section className="py-20 bg-card">
         <div className="container-custom">
-          <h2 className="heading-1 text-center mb-12">Mes Services</h2>
+          <h2 className="heading-1 text-center mb-12">Mes Services de Développement Web</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
               <Link 
                 key={index}
                 to={service.link}
                 className="portfolio-card p-8 text-center hover:no-underline group"
+                title={`En savoir plus sur ${service.title}`}
               >
                 <div className="text-primary mb-4 flex justify-center">
                   {service.icon}
