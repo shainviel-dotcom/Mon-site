@@ -147,8 +147,9 @@ const HomePage = () => {
                   <div className="relative overflow-hidden">
                     <img
                       src={project.image_url}
-                      alt={project.title}
+                      alt={`Capture d'écran du site web ${project.title} - ${project.category} créé par Shain85`}
                       className="w-full h-40 object-cover"
+                      loading="lazy"
                     />
                     <div className="absolute top-2 right-2">
                       <span className="px-2 py-1 bg-brand-primary text-text-inverse rounded text-xs font-semibold">
