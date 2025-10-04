@@ -547,6 +547,204 @@ ${quoteForm.description}
               </div>
             </form>
           )}
+
+          {/* Admin Tools Section - Only visible in admin context */}
+          {window.location.pathname.includes('admin') && (
+            <div className="mt-16 space-y-8">
+              {/* Contract Template */}
+              <div className="bg-card border border-brand-primary rounded-lg p-6">
+                <h3 className="heading-2 text-lg mb-6">📋 Modèle de Contrat de Prestation Web</h3>
+                
+                <div className="bg-page p-6 rounded-lg text-sm space-y-4 max-h-96 overflow-y-auto">
+                  <div className="text-center font-bold text-primary mb-4">
+                    CONTRAT DE PRESTATION DE SERVICES WEB<br />
+                    SHAIN85
+                  </div>
+
+                  <div>
+                    <strong>ENTRE :</strong><br />
+                    Shain85, Auto-entrepreneur<br />
+                    Email : estebad.liloan@gmail.com<br />
+                    Tél : +33 7 81 21 26 25<br />
+                    Ci-après dénommé "Le Prestataire"
+                  </div>
+
+                  <div>
+                    <strong>ET :</strong><br />
+                    [NOM DU CLIENT]<br />
+                    [ADRESSE]<br />
+                    [EMAIL]<br />
+                    [TÉLÉPHONE]<br />
+                    Ci-après dénommé "Le Client"
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 1 - OBJET</strong><br />
+                    Le présent contrat a pour objet la réalisation par le Prestataire de [DÉCRIRE LE PROJET]
+                    selon les spécifications définies en annexe.
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 2 - PRESTATIONS</strong><br />
+                    • Création/développement : [DÉTAIL]<br />
+                    • Livraison : [DATE]<br />
+                    • Formation si nécessaire<br />
+                    • 2 retouches gratuites incluses<br />
+                    • Maintenance corrective 30 jours
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 3 - PRIX ET MODALITÉS DE PAIEMENT</strong><br />
+                    Prix total : [MONTANT] € TTC<br />
+                    • Acompte : 50% à la signature ([MONTANT/2] €)<br />
+                    • Solde : 50% à la livraison ([MONTANT/2] €)<br />
+                    Paiement par virement bancaire ou CB en ligne.
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 4 - DÉLAIS</strong><br />
+                    Délai de réalisation : [X] semaines à compter de la réception de l'acompte<br />
+                    et de tous les éléments nécessaires (textes, images, accès).
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 5 - PROPRIÉTÉ INTELLECTUELLE</strong><br />
+                    Le Client devient propriétaire du site web après paiement intégral.<br />
+                    Le code source reste propriété du Prestataire sauf accord contraire.
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 6 - RESPONSABILITÉS</strong><br />
+                    Le Prestataire s'engage à livrer un travail conforme aux spécifications.<br />
+                    Le Client s'engage à fournir tous les éléments nécessaires dans les délais.
+                  </div>
+
+                  <div>
+                    <strong>ARTICLE 7 - RÉSILIATION</strong><br />
+                    En cas de résiliation par le Client, les sommes versées restent acquises.<br />
+                    En cas de résiliation par le Prestataire, remboursement au prorata.
+                  </div>
+
+                  <div>
+                    <strong>FAIT À [VILLE], LE [DATE]</strong><br /><br />
+                    <div className="flex justify-between">
+                      <div>
+                        <strong>Le Prestataire</strong><br />
+                        Shain85<br />
+                        Signature :
+                      </div>
+                      <div>
+                        <strong>Le Client</strong><br />
+                        [NOM]<br />
+                        Signature :
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-4 flex space-x-4">
+                  <button 
+                    onClick={() => {
+                      const content = document.querySelector('.bg-page.p-6.rounded-lg').innerText;
+                      navigator.clipboard.writeText(content);
+                      toast.success('Contrat copié dans le presse-papiers');
+                    }}
+                    className="btn-secondary"
+                  >
+                    📋 Copier le contrat
+                  </button>
+                  <button 
+                    onClick={() => window.print()}
+                    className="btn-secondary"
+                  >
+                    🖨️ Imprimer
+                  </button>
+                </div>
+              </div>
+
+              {/* Invoice/Payment System */}
+              <div className="bg-card border border-brand-primary rounded-lg p-6">
+                <h3 className="heading-2 text-lg mb-6">💳 Système de Facturation</h3>
+                
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {/* Invoice Generator */}
+                  <div className="space-y-4">
+                    <h4 className="font-semibold text-primary">Générateur de Facture</h4>
+                    <input
+                      type="text"
+                      placeholder="Nom du client"
+                      className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                    />
+                    <input
+                      type="text"
+                      placeholder="Prestation réalisée"
+                      className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                    />
+                    <input
+                      type="number"
+                      placeholder="Montant HT (€)"
+                      className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                    />
+                    <select className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary">
+                      <option>TVA : Non applicable (Auto-entrepreneur)</option>
+                      <option>TVA : 20%</option>
+                    </select>
+                    <button className="btn-primary w-full">
+                      📄 Générer la facture
+                    </button>
+                  </div>
+
+                  {/* Payment Links */}
+                  <div className="space-y-4">
+                    <h4 className="font-semibold text-primary">Liens de Paiement CB</h4>
+                    <p className="text-secondary text-sm">
+                      Intégrations recommandées pour accepter les paiements :
+                    </p>
+                    
+                    <div className="space-y-3">
+                      <div className="bg-page p-4 rounded border">
+                        <strong className="text-primary">Stripe</strong>
+                        <p className="text-xs text-secondary">
+                          Paiement en ligne sécurisé • 1.4% + 0.25€ par transaction
+                        </p>
+                        <button className="btn-secondary text-sm mt-2">
+                          🔗 Configurer Stripe
+                        </button>
+                      </div>
+
+                      <div className="bg-page p-4 rounded border">
+                        <strong className="text-primary">PayPal</strong>
+                        <p className="text-xs text-secondary">
+                          Solution internationale • 2.9% + 0.35€ par transaction
+                        </p>
+                        <button className="btn-secondary text-sm mt-2">
+                          🔗 Configurer PayPal
+                        </button>
+                      </div>
+
+                      <div className="bg-page p-4 rounded border">
+                        <strong className="text-primary">Sumup</strong>
+                        <p className="text-xs text-secondary">
+                          Simple et français • 1.95% par transaction
+                        </p>
+                        <button className="btn-secondary text-sm mt-2">
+                          🔗 Configurer SumUp
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="bg-secondary-olive p-4 rounded">
+                      <strong className="text-primary text-sm">💡 Note :</strong>
+                      <p className="text-xs text-primary">
+                        Pour l'instant, utilisez les virements bancaires.<br />
+                        Les paiements CB peuvent être ajoutés plus tard.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>
