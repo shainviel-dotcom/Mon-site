@@ -69,10 +69,20 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-border-medium mt-8 pt-8 text-center">
-          <p className="text-secondary body-small">
-            © 2025 Shain85. Tous droits réservés.
-          </p>
+        <div className="border-t border-border-medium mt-8 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p className="text-secondary body-small">
+              © 2025 Shain85. Tous droits réservés.
+            </p>
+            <div className="flex space-x-4">
+              <Link to="/mentions-legales" className="text-secondary hover:text-primary text-sm transition-colors">
+                Mentions légales
+              </Link>
+              <Link to="/mentions-legales" className="text-secondary hover:text-primary text-sm transition-colors">
+                Politique de confidentialité
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
