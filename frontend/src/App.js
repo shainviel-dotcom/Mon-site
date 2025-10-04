@@ -84,6 +84,15 @@ function App() {
                 <Footer />
               </>
             } />
+            <Route path="/mentions-legales" element={
+              <>
+                <Header />
+                <main>
+                  <LegalPage />
+                </main>
+                <Footer />
+              </>
+            } />
           </Routes>
           <Toaster />
         </div>
