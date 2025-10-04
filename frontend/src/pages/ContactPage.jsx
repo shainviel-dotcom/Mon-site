@@ -46,17 +46,56 @@ const ContactPage = () => {
     });
   };
 
-  const handleSubmit = async (e) => {
+  const handleQuoteChange = (e) => {
+    const { name, value, type, checked } = e.target;
+    
+    if (type === 'checkbox') {
+      setQuoteForm(prev => ({
+        ...prev,
+        features: checked 
+          ? [...prev.features, value]
+          : prev.features.filter(f => f !== value)
+      }));
+    } else {
+      setQuoteForm({
+        ...quoteForm,
+        [name]: value
+      });
+    }
+  };
+
+  const handleQuoteSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
 
     try {
-      const response = await axios.post(`${API}/contact`, formData);
+      const quoteData = {
+        ...formData,
+        subject: `Demande de devis - ${quoteForm.projectType}`,
+        service: quoteForm.projectType,
+        message: `
+DEMANDE DE DEVIS DÉTAILLÉE
+
+Entreprise: ${quoteForm.company}
+Téléphone: ${quoteForm.phone}
+Type de projet: ${quoteForm.projectType}
+Budget: ${quoteForm.budget}
+Délai souhaité: ${quoteForm.timeline}
+
+Fonctionnalités souhaitées:
+${quoteForm.features.join(', ')}
+
+Description du projet:
+${quoteForm.description}
+        `
+      };
+
+      const response = await axios.post(`${API}/contact`, quoteData);
       
       if (response.data) {
-        toast.success('Message envoyé avec succès ! Je vous répondrai rapidement.');
+        toast.success('Demande de devis envoyée ! Je vous contacterai sous 24h avec une proposition détaillée.');
         
-        // Reset form
+        // Reset forms
         setFormData({
           name: '',
           email: '',
@@ -64,9 +103,21 @@ const ContactPage = () => {
           service: '',
           message: ''
         });
+        
+        setQuoteForm({
+          projectType: '',
+          budget: '',
+          timeline: '',
+          features: [],
+          description: '',
+          company: '',
+          phone: ''
+        });
+        
+        setShowQuoteForm(false);
       }
     } catch (error) {
-      console.error('Contact form submission error:', error);
+      console.error('Quote form submission error:', error);
       toast.error('Erreur lors de l\'envoi. Veuillez réessayer.');
     } finally {
       setIsSubmitting(false);
