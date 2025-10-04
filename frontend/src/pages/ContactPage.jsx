@@ -180,9 +180,18 @@ const ContactPage = () => {
 
           {/* Contact Form */}
           <div className="fade-in-up">
-            <h2 className="heading-2 mb-8">Envoyer un Message</h2>
+            <div className="flex justify-between items-center mb-8">
+              <h2 className="heading-2">Envoyer un Message</h2>
+              <button 
+                onClick={() => setShowQuoteForm(!showQuoteForm)}
+                className={showQuoteForm ? "btn-secondary" : "btn-primary"}
+              >
+                {showQuoteForm ? 'Message Simple' : 'Demande de Devis Détaillée'}
+              </button>
+            </div>
             
-            <form onSubmit={handleSubmit} className="space-y-6">
+            {!showQuoteForm ? (
+              <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name */}
               <div>
                 <label htmlFor="name" className="block text-primary font-medium mb-2">
