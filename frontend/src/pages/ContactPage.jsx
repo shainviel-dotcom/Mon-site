@@ -29,6 +29,14 @@ const ContactPage = () => {
     phone: ''
   });
 
+  // Invoice form state
+  const [invoiceForm, setInvoiceForm] = useState({
+    clientName: '',
+    service: '',
+    amountHT: '',
+    tva: '0'
+  });
+
   const services = [
     'Site professionnel simple (500€)',
     'Site professionnel avec options (1000€)', 
