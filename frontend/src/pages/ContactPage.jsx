@@ -732,25 +732,47 @@ ${tvaRate === 0 ? 'TVA non applicable - Article 293 B du CGI' : ''}
                     <input
                       type="text"
                       placeholder="Nom du client"
+                      value={invoiceForm.clientName}
+                      onChange={(e) => setInvoiceForm({...invoiceForm, clientName: e.target.value})}
                       className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
                     />
                     <input
                       type="text"
                       placeholder="Prestation réalisée"
+                      value={invoiceForm.service}
+                      onChange={(e) => setInvoiceForm({...invoiceForm, service: e.target.value})}
                       className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
                     />
                     <input
                       type="number"
                       placeholder="Montant HT (€)"
+                      value={invoiceForm.amountHT}
+                      onChange={(e) => setInvoiceForm({...invoiceForm, amountHT: e.target.value})}
                       className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
                     />
-                    <select className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary">
-                      <option>TVA : Non applicable (Auto-entrepreneur)</option>
-                      <option>TVA : 20%</option>
+                    <select 
+                      value={invoiceForm.tva}
+                      onChange={(e) => setInvoiceForm({...invoiceForm, tva: e.target.value})}
+                      className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                    >
+                      <option value="0">TVA : Non applicable (Auto-entrepreneur)</option>
+                      <option value="20">TVA : 20%</option>
                     </select>
-                    <button className="btn-primary w-full">
+                    <button 
+                      onClick={generateInvoice}
+                      className="btn-primary w-full"
+                    >
                       📄 Générer la facture
                     </button>
+                    
+                    {invoiceForm.amountHT && (
+                      <div className="bg-page p-3 rounded text-sm">
+                        <strong className="text-primary">Aperçu:</strong><br />
+                        HT: {parseFloat(invoiceForm.amountHT || 0).toFixed(2)}€<br />
+                        TVA: {(parseFloat(invoiceForm.amountHT || 0) * parseFloat(invoiceForm.tva) / 100).toFixed(2)}€<br />
+                        <strong>TTC: {(parseFloat(invoiceForm.amountHT || 0) * (1 + parseFloat(invoiceForm.tva) / 100)).toFixed(2)}€</strong>
+                      </div>
+                    )}
                   </div>
 
                   {/* Payment Links */}
