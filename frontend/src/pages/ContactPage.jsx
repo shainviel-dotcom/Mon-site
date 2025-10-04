@@ -304,6 +304,13 @@ const ContactPage = () => {
             <p className="text-secondary text-sm mt-4 text-center">
               Je m'engage à vous répondre dans les 24h ouvrées
             </p>
+            ) : (
+              <div className="text-center py-8">
+                <p className="text-secondary">
+                  Utilisez le bouton ci-dessus pour basculer vers le formulaire de devis détaillé
+                </p>
+              </div>
+            )}
           </div>
 
           {/* Quote Form */}
