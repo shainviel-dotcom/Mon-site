@@ -16,6 +16,18 @@ const ContactPage = () => {
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showQuoteForm, setShowQuoteForm] = useState(false);
+
+  // Quote form state
+  const [quoteForm, setQuoteForm] = useState({
+    projectType: '',
+    budget: '',
+    timeline: '',
+    features: [],
+    description: '',
+    company: '',
+    phone: ''
+  });
 
   const services = [
     'Site professionnel simple (500€)',
