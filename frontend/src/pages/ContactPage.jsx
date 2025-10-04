@@ -305,6 +305,163 @@ const ContactPage = () => {
               Je m'engage à vous répondre dans les 24h ouvrées
             </p>
           </div>
+
+          {/* Quote Form */}
+          {showQuoteForm && (
+            <form onSubmit={handleQuoteSubmit} className="space-y-6 mt-8">
+              <div className="bg-card border border-brand-primary rounded-lg p-6">
+                <h3 className="heading-2 text-lg mb-6 text-center">📋 Formulaire de Devis Détaillé</h3>
+                
+                {/* Basic Info */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Nom complet *"
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  />
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email *"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  />
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                  <input
+                    type="text"
+                    name="company"
+                    placeholder="Entreprise / Organisation"
+                    value={quoteForm.company}
+                    onChange={handleQuoteChange}
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  />
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Téléphone"
+                    value={quoteForm.phone}
+                    onChange={handleQuoteChange}
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  />
+                </div>
+
+                {/* Project Details */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                  <select
+                    name="projectType"
+                    value={quoteForm.projectType}
+                    onChange={handleQuoteChange}
+                    required
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  >
+                    <option value="">Type de projet *</option>
+                    <option value="Site professionnel simple">Site professionnel simple (500€)</option>
+                    <option value="Site avec options">Site avec options (1000€)</option>
+                    <option value="Mise en page thèse">Mise en page thèse (100€)</option>
+                    <option value="Thèse avec figures">Thèse avec figures (500€)</option>
+                    <option value="Jeu vidéo">Jeu vidéo personnalisé</option>
+                    <option value="Autre">Autre (préciser)</option>
+                  </select>
+                  
+                  <select
+                    name="budget"
+                    value={quoteForm.budget}
+                    onChange={handleQuoteChange}
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  >
+                    <option value="">Budget estimé</option>
+                    <option value="100-500€">100€ - 500€</option>
+                    <option value="500-1000€">500€ - 1000€</option>
+                    <option value="1000-2000€">1000€ - 2000€</option>
+                    <option value="2000€+">Plus de 2000€</option>
+                    <option value="À discuter">À discuter</option>
+                  </select>
+
+                  <select
+                    name="timeline"
+                    value={quoteForm.timeline}
+                    onChange={handleQuoteChange}
+                    className="px-4 py-3 bg-page border border-border-medium rounded-lg text-primary"
+                  >
+                    <option value="">Délai souhaité</option>
+                    <option value="1 semaine">1 semaine</option>
+                    <option value="2-3 semaines">2-3 semaines</option>
+                    <option value="1 mois">1 mois</option>
+                    <option value="2-3 mois">2-3 mois</option>
+                    <option value="Pas de deadline">Pas de deadline</option>
+                  </select>
+                </div>
+
+                {/* Features Checklist */}
+                <div className="mb-6">
+                  <label className="block text-primary font-medium mb-4">
+                    Fonctionnalités souhaitées (cochez tout ce qui s'applique) :
+                  </label>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                    {projectFeatures.map((feature, index) => (
+                      <label key={index} className="flex items-center space-x-2 text-secondary">
+                        <input
+                          type="checkbox"
+                          value={feature}
+                          checked={quoteForm.features.includes(feature)}
+                          onChange={handleQuoteChange}
+                          className="rounded border-border-medium"
+                        />
+                        <span className="text-sm">{feature}</span>
+                      </label>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Project Description */}
+                <div className="mb-6">
+                  <label className="block text-primary font-medium mb-2">
+                    Description détaillée du projet *
+                  </label>
+                  <textarea
+                    name="description"
+                    value={quoteForm.description}
+                    onChange={handleQuoteChange}
+                    required
+                    rows={6}
+                    placeholder="Décrivez votre projet en détail : objectifs, public cible, références, contraintes spéciales..."
+                    className="w-full px-4 py-3 bg-page border border-border-medium rounded-lg text-primary placeholder-text-secondary resize-vertical"
+                  />
+                </div>
+
+                {/* Submit */}
+                <button
+                  type="submit"
+                  disabled={isSubmitting}
+                  className={`btn-primary w-full text-lg ${isSubmitting ? 'opacity-50 cursor-not-allowed' : ''}`}
+                >
+                  {isSubmitting ? (
+                    <>
+                      <Loader2 className="w-5 h-5 animate-spin mr-2" />
+                      Envoi en cours...
+                    </>
+                  ) : (
+                    <>
+                      <Send className="w-5 h-5 mr-2" />
+                      Envoyer la Demande de Devis
+                    </>
+                  )}
+                </button>
+                
+                <p className="text-secondary text-sm text-center mt-4">
+                  📞 <strong>Réponse sous 24h</strong> avec devis détaillé et planning projet
+                </p>
+              </div>
+            </form>
+          )}
         </div>
       </div>
     </div>
