@@ -159,6 +159,57 @@ ${quoteForm.description}
     }
   };
 
+  const generateInvoice = () => {
+    if (!invoiceForm.clientName || !invoiceForm.service || !invoiceForm.amountHT) {
+      toast.error('Veuillez remplir tous les champs obligatoires');
+      return;
+    }
+
+    const amountHT = parseFloat(invoiceForm.amountHT);
+    const tvaRate = parseFloat(invoiceForm.tva);
+    const tvaAmount = amountHT * (tvaRate / 100);
+    const amountTTC = amountHT + tvaAmount;
+    const invoiceNumber = `SHAIN85-${new Date().getFullYear()}-${String(Date.now()).slice(-4)}`;
+    
+    const invoiceContent = `
+FACTURE N° ${invoiceNumber}
+
+Date: ${new Date().toLocaleDateString('fr-FR')}
+
+ÉMETTEUR:
+Shain85 - Auto-entrepreneur
+Email: estebad.liloan@gmail.com  
+Tél: +33 7 81 21 26 25
+
+CLIENT:
+${invoiceForm.clientName}
+
+PRESTATION:
+${invoiceForm.service}
+
+DÉTAIL:
+Montant HT: ${amountHT.toFixed(2)} €
+TVA (${tvaRate}%): ${tvaAmount.toFixed(2)} €
+TOTAL TTC: ${amountTTC.toFixed(2)} €
+
+Paiement à réception par virement bancaire.
+Délai de paiement: 30 jours.
+
+${tvaRate === 0 ? 'TVA non applicable - Article 293 B du CGI' : ''}
+    `;
+
+    // Create a downloadable file
+    const blob = new Blob([invoiceContent], { type: 'text/plain' });
+    const url = window.URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Facture_${invoiceNumber}.txt`;
+    a.click();
+    window.URL.revokeObjectURL(url);
+    
+    toast.success('Facture générée et téléchargée !');
+  };
+
   const projectFeatures = [
     'Design responsive mobile',
     'Système de gestion de contenu (CMS)', 
