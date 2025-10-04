@@ -11,6 +11,7 @@ import JeuxPage from "./pages/JeuxPage";
 import LaTeXPage from "./pages/LaTeXPage";
 import ContactPage from "./pages/ContactPage";
 import AdminPage from "./pages/AdminPage";
+import LegalPage from "./pages/LegalPage";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
