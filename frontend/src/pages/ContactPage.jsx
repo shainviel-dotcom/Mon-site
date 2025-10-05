@@ -510,7 +510,7 @@ ${tvaRate === 0 ? 'TVA non applicable - Article 293 B du CGI' : ''}
                     <option value="Site avec options">Site avec options (1000€)</option>
                     <option value="Mise en page thèse">Mise en page thèse (100€)</option>
                     <option value="Thèse avec figures">Thèse avec figures (500€)</option>
-                    <option value="Jeu vidéo">Jeu vidéo personnalisé</option>
+                    <option value="Template LaTeX">Template LaTeX personnalisé</option>
                     <option value="Autre">Autre (préciser)</option>
                   </select>
                   
