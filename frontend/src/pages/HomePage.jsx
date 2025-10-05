@@ -22,12 +22,6 @@ const HomePage = () => {
       link: "/workdesign"
     },
     {
-      icon: <Gamepad2 className="w-8 h-8" />,
-      title: "Jeux Vidéos",
-      description: "Développement de jeux vidéos simples et amusants",
-      link: "/jeux"
-    },
-    {
       icon: <FileText className="w-8 h-8" />,
       title: "LaTeX & Thèses",
       description: "Mise en page de thèses et création de templates LaTeX",
