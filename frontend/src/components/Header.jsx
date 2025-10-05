@@ -9,7 +9,6 @@ const Header = () => {
   const navItems = [
     { path: '/', label: 'Accueil' },
     { path: '/workdesign', label: 'Workdesign' },
-    { path: '/jeux', label: 'Jeux' },
     { path: '/latex', label: 'LaTeX' },
     { path: '/contact', label: 'Contact' }
   ];
