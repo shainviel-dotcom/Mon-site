@@ -436,11 +436,11 @@ ${tvaRate === 0 ? 'TVA non applicable - Article 293 B du CGI' : ''}
                   </>
                 )}
               </button>
-            </form>
 
-            <p className="text-secondary text-sm mt-4 text-center">
-              Je m'engage à vous répondre dans les 24h ouvrées
-            </p>
+              <p className="text-secondary text-sm mt-4 text-center">
+                Je m'engage à vous répondre dans les 24h ouvrées
+              </p>
+            </form>
             ) : (
               <div className="text-center py-8">
                 <p className="text-secondary">
