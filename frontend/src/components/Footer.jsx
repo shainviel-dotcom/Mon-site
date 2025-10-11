@@ -76,10 +76,10 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <Link to="/mentions-legales" className="text-secondary hover:text-primary text-sm transition-colors">
-                Mentions légales
+                CGV & Mentions légales
               </Link>
               <Link to="/mentions-legales" className="text-secondary hover:text-primary text-sm transition-colors">
-                Politique de confidentialité
+                Protection des données
               </Link>
             </div>
           </div>
