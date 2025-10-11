@@ -12,189 +12,317 @@ const LegalPage = () => {
           Retour à l'accueil
         </Link>
 
-        {/* Mentions Légales */}
+        {/* CGV */}
         <section className="mb-16">
-          <h1 className="heading-1 mb-8">Mentions Légales</h1>
+          <h1 className="heading-1 mb-8 text-center">CONDITIONS GÉNÉRALES DE VENTE</h1>
+          <div className="text-center mb-8">
+            <p className="text-secondary">En vigueur au {new Date().toLocaleDateString('fr-FR')}</p>
+            <p className="text-secondary">Shain85 - Prestations de création de sites internet</p>
+          </div>
           
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Informations sur l'éditeur</h2>
-            
-            <div className="space-y-4 text-secondary">
-              <div>
-                <strong className="text-primary">Dénomination sociale :</strong> Shain85
-              </div>
-              <div>
-                <strong className="text-primary">Forme juridique :</strong> Auto-entrepreneur / Micro-entreprise
-              </div>
-              <div>
-                <strong className="text-primary">Responsable de publication :</strong> Shain85
-              </div>
-              <div>
-                <strong className="text-primary">Adresse email :</strong> estebad.liloan@gmail.com
-              </div>
-              <div>
-                <strong className="text-primary">Téléphone :</strong> +33 7 81 21 26 25
-              </div>
-              <div>
-                <strong className="text-primary">Pays :</strong> France
-              </div>
+          {/* Article 1 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 1 - PRÉSENTATION DU PRESTATAIRE</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">Dénomination sociale :</strong> Shain85</p>
+              <p><strong className="text-primary">Statut juridique :</strong> Auto-entrepreneur (Micro-entreprise)</p>
+              <p><strong className="text-primary">SIRET :</strong> [À COMPLÉTER]</p>
+              <p><strong className="text-primary">Code APE :</strong> [À COMPLÉTER - Ex: 6201Z]</p>
+              <p><strong className="text-primary">Siège social :</strong> [À COMPLÉTER]</p>
+              <p><strong className="text-primary">Email :</strong> estebad.liloan@gmail.com</p>
+              <p><strong className="text-primary">Téléphone :</strong> +33 7 81 21 26 25</p>
+              <p><strong className="text-primary">N° TVA intracommunautaire :</strong> Non applicable (Franchise en base de TVA)</p>
+              <p>Ci-après dénommé <strong>« Le Prestataire »</strong> ou <strong>« Shain85 »</strong></p>
             </div>
           </div>
 
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Hébergement</h2>
-            <div className="space-y-4 text-secondary">
-              <div>
-                <strong className="text-primary">Hébergeur :</strong> À définir selon plateforme de déploiement
-              </div>
+          {/* Article 2 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 2 - OBJET ET CHAMP D'APPLICATION</h2>
+            <div className="space-y-3 text-secondary">
               <p>
-                Le site web shain85.fr est hébergé par la plateforme de déploiement choisie, 
-                conforme aux réglementations en vigueur concernant l'hébergement de données.
+                Les présentes Conditions Générales de Vente (CGV) régissent exclusivement les relations 
+                contractuelles entre le Prestataire et ses clients (ci-après <strong>« Le Client »</strong>) 
+                dans le cadre de prestations de :
               </p>
-            </div>
-          </div>
-
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Propriété intellectuelle</h2>
-            <div className="space-y-4 text-secondary">
-              <p>
-                L'ensemble de ce site relève de la législation française et internationale sur le droit d'auteur 
-                et la propriété intellectuelle. Tous les droits de reproduction sont réservés, y compris pour 
-                les documents téléchargeables et les éléments iconographiques et photographiques.
-              </p>
-              <p>
-                La reproduction de tout ou partie de ce site sur un support électronique quel qu'il soit est 
-                formellement interdite sauf autorisation expresse du directeur de publication.
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-card rounded-lg p-8">
-            <h2 className="heading-2 text-lg mb-6">Limitation de responsabilité</h2>
-            <div className="space-y-4 text-secondary">
-              <p>
-                Les informations contenues sur ce site sont aussi précises que possible et le site est périodiquement 
-                remis à jour, mais peut toutefois contenir des inexactitudes, des omissions ou des lacunes.
-              </p>
-              <p>
-                Si vous constatez une lacune, erreur ou ce qui parait être un dysfonctionnement, 
-                merci de bien vouloir le signaler par email à estebad.liloan@gmail.com en décrivant 
-                le problème de la manière la plus précise possible.
-              </p>
-              <p>
-                Tout contenu téléchargé se fait aux risques et périls de l'utilisateur et sous sa seule responsabilité.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Politique de Confidentialité */}
-        <section>
-          <h1 className="heading-1 mb-8">Politique de Confidentialité</h1>
-          
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Collecte des données personnelles</h2>
-            <div className="space-y-4 text-secondary">
-              <p>
-                <strong className="text-primary">Données collectées :</strong> Dans le cadre de l'utilisation des services 
-                de Shain85, nous collectons les données suivantes :
-              </p>
-              <ul className="list-disc list-inside space-y-2 ml-4">
-                <li>Nom et prénom</li>
-                <li>Adresse email</li>
-                <li>Numéro de téléphone (optionnel)</li>
-                <li>Nom de l'entreprise (optionnel)</li>
-                <li>Messages et demandes envoyés via les formulaires de contact</li>
+              <ul className="list-disc list-inside ml-4 space-y-1">
+                <li>Conception et création de sites internet</li>
+                <li>Refonte et mise à jour de sites existants</li>
+                <li>Mise en page de documents LaTeX (thèses, mémoires)</li>
+                <li>Création de templates LaTeX personnalisés</li>
+                <li>Maintenance et hébergement web (en option)</li>
               </ul>
               <p>
-                <strong className="text-primary">Finalité :</strong> Ces données sont collectées uniquement pour :
-              </p>
-              <ul className="list-disc list-inside space-y-2 ml-4">
-                <li>Répondre à vos demandes de contact et devis</li>
-                <li>Assurer le suivi de nos prestations</li>
-                <li>Améliorer nos services</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Utilisation et conservation des données</h2>
-            <div className="space-y-4 text-secondary">
-              <p>
-                <strong className="text-primary">Conservation :</strong> Vos données personnelles sont conservées 
-                pour une durée maximale de 3 ans à compter de votre dernière interaction avec nos services.
-              </p>
-              <p>
-                <strong className="text-primary">Utilisation :</strong> Nous nous engageons à ne jamais vendre, 
-                louer ou céder vos données personnelles à des tiers sans votre consentement explicite.
-              </p>
-              <p>
-                <strong className="text-primary">Sécurité :</strong> Nous mettons en œuvre des mesures techniques 
-                et organisationnelles appropriées pour protéger vos données contre tout accès non autorisé, 
-                altération, divulgation ou destruction.
+                Toute commande implique l'acceptation pleine et entière des présentes CGV, 
+                conformément aux articles L.441-1 et suivants du Code de commerce.
               </p>
             </div>
           </div>
 
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Vos droits (RGPD)</h2>
-            <div className="space-y-4 text-secondary">
+          {/* Article 3 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 3 - PROCESSUS DE COMMANDE ET DEVIS</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">3.1 Établissement du devis</strong></p>
               <p>
-                Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :
+                Toute prestation fait l'objet d'un devis gratuit établi sur mesure après échange 
+                avec le Client sur ses besoins et spécifications techniques.
               </p>
-              <ul className="list-disc list-inside space-y-2 ml-4">
-                <li><strong>Droit d'accès :</strong> Vous pouvez demander l'accès à vos données personnelles</li>
-                <li><strong>Droit de rectification :</strong> Vous pouvez demander la correction de données inexactes</li>
-                <li><strong>Droit d'effacement :</strong> Vous pouvez demander la suppression de vos données</li>
-                <li><strong>Droit d'opposition :</strong> Vous pouvez vous opposer au traitement de vos données</li>
-                <li><strong>Droit à la portabilité :</strong> Vous pouvez demander la récupération de vos données</li>
-              </ul>
+              
+              <p><strong className="text-primary">3.2 Validité du devis</strong></p>
               <p>
-                Pour exercer ces droits, contactez-nous à : <strong>estebad.liloan@gmail.com</strong>
+                Le devis est valable 30 jours à compter de sa date d'émission. 
+                Passé ce délai, les tarifs sont susceptibles d'être révisés.
               </p>
-            </div>
-          </div>
-
-          <div className="bg-card rounded-lg p-8 mb-8">
-            <h2 className="heading-2 text-lg mb-6">Cookies et technologies similaires</h2>
-            <div className="space-y-4 text-secondary">
+              
+              <p><strong className="text-primary">3.3 Acceptation et signature</strong></p>
               <p>
-                Ce site utilise des technologies standards pour améliorer l'expérience utilisateur :
+                La commande est ferme et définitive dès signature du devis par le Client, 
+                accompagnée du versement de l'acompte prévu à l'article 4.
               </p>
-              <ul className="list-disc list-inside space-y-2 ml-4">
-                <li><strong>Cookies techniques :</strong> Nécessaires au fonctionnement du site</li>
-                <li><strong>Stockage local :</strong> Pour sauvegarder vos préférences</li>
-              </ul>
+              
+              <p><strong className="text-primary">3.4 Cahier des charges</strong></p>
               <p>
-                Aucun cookie publicitaire ou de tracking n'est utilisé sans votre consentement.
+                Le devis signé fait office de cahier des charges. Toute modification ultérieure 
+                fera l'objet d'un avenant chiffré et signé par les deux parties.
               </p>
             </div>
           </div>
 
-          <div className="bg-card rounded-lg p-8">
-            <h2 className="heading-2 text-lg mb-6">Contact et réclamations</h2>
-            <div className="space-y-4 text-secondary">
-              <p>
-                Pour toute question concernant cette politique de confidentialité ou l'exercice de vos droits :
-              </p>
+          {/* Article 4 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 4 - TARIFS ET MODALITÉS DE PAIEMENT</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">4.1 Tarifs</strong></p>
               <div className="bg-page p-4 rounded">
-                <p><strong>Email :</strong> estebad.liloan@gmail.com</p>
-                <p><strong>Téléphone :</strong> +33 7 81 21 26 25</p>
+                <ul className="space-y-1">
+                  <li>• Site professionnel simple : <strong>500€ TTC</strong></li>
+                  <li>• Site professionnel avec options : <strong>1 000€ TTC</strong></li>
+                  <li>• Mise en page de thèse LaTeX : <strong>100€ TTC</strong></li>
+                  <li>• Thèse avec figures graphiques : <strong>500€ TTC</strong></li>
+                </ul>
+                <p className="text-xs mt-2">2 retouches gratuites incluses pour tous les sites web</p>
               </div>
+              
+              <p><strong className="text-primary">4.2 Modalités de paiement</strong></p>
+              <ul className="list-disc list-inside ml-4 space-y-1">
+                <li><strong>30% d'acompte</strong> à la signature du devis</li>
+                <li><strong>40% en cours de réalisation</strong> (à la présentation de la maquette)</li>
+                <li><strong>30% solde</strong> à la livraison finale</li>
+              </ul>
+              
+              <p><strong className="text-primary">4.3 Moyens de paiement</strong></p>
               <p>
-                Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la 
-                <strong> Commission Nationale de l'Informatique et des Libertés (CNIL)</strong>.
+                Paiement par virement bancaire ou carte bancaire en ligne. 
+                Délai de règlement : 30 jours à réception de facture.
               </p>
+              
+              <p><strong className="text-primary">4.4 Retard de paiement</strong></p>
+              <p>
+                Conformément aux articles L.441-3 et L.441-10 du Code de commerce, 
+                tout retard de paiement entraîne l'exigibilité d'intérêts de retard 
+                au taux de 3 fois le taux légal, ainsi qu'une indemnité forfaitaire 
+                de recouvrement de 40€.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 5 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 5 - DÉLAIS ET OBLIGATIONS DU CLIENT</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">5.1 Délais de réalisation</strong></p>
+              <p>
+                Les délais sont indicatifs et courent à compter de la réception de l'acompte 
+                et de tous les éléments nécessaires fournis par le Client.
+              </p>
+              
+              <p><strong className="text-primary">5.2 Obligations du Client</strong></p>
+              <p>Le Client s'engage à fournir dans les meilleurs délais :</p>
+              <ul className="list-disc list-inside ml-4 space-y-1">
+                <li>Tous les contenus (textes, images, vidéos)</li>
+                <li>Les accès nécessaires (hébergement, domaine)</li>
+                <li>Les validations aux étapes définies</li>
+                <li>Sa collaboration active tout au long du projet</li>
+              </ul>
+              
+              <p><strong className="text-primary">5.3 Suspension pour défaut du Client</strong></p>
+              <p>
+                Tout retard ou défaut de fourniture d'éléments par le Client 
+                suspend automatiquement les délais sans mise en demeure préalable.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 6 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 6 - PROPRIÉTÉ INTELLECTUELLE</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">6.1 Transfert de propriété</strong></p>
+              <p>
+                Le Client devient propriétaire du site web et de ses contenus 
+                après paiement intégral du prix. Jusqu'à ce paiement, 
+                le Prestataire conserve l'entière propriété de ses créations.
+              </p>
+              
+              <p><strong className="text-primary">6.2 Code source et outils</strong></p>
+              <p>
+                Le code source, frameworks, plugins et outils techniques 
+                développés ou utilisés restent la propriété du Prestataire, 
+                sauf accord contraire écrit.
+              </p>
+              
+              <p><strong className="text-primary">6.3 Droit de référence</strong></p>
+              <p>
+                Le Prestataire se réserve le droit de mentionner la réalisation 
+                dans ses références commerciales et d'inclure un lien discret 
+                vers son site dans le pied de page.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 7 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 7 - RESPONSABILITÉ ET GARANTIES</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">7.1 Obligations du Prestataire</strong></p>
+              <p>
+                Le Prestataire s'engage à livrer un travail conforme aux spécifications 
+                du devis et aux règles de l'art. Il garantit le fonctionnement 
+                du site pendant 30 jours après livraison.
+              </p>
+              
+              <p><strong className="text-primary">7.2 Limitation de responsabilité</strong></p>
+              <p>
+                La responsabilité du Prestataire est limitée au montant du contrat. 
+                Il ne peut être tenu responsable des dommages indirects, 
+                perte d'exploitation, manque à gagner ou perte de données.
+              </p>
+              
+              <p><strong className="text-primary">7.3 Force majeure</strong></p>
+              <p>
+                Sont considérés comme cas de force majeure les événements 
+                imprévisibles et irrésistibles au sens de l'article 1218 du Code civil.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 8 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 8 - RÉSILIATION ET RÉTRACTATION</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">8.1 Droit de rétractation</strong></p>
+              <p>
+                Conformément à l'article L.221-28 du Code de la consommation, 
+                les prestations de services sur mesure ne bénéficient pas 
+                du droit de rétractation de 14 jours.
+              </p>
+              
+              <p><strong className="text-primary">8.2 Résiliation par le Client</strong></p>
+              <p>
+                En cas de résiliation anticipée par le Client, les sommes versées 
+                restent acquises au Prestataire à titre de dédommagement.
+              </p>
+              
+              <p><strong className="text-primary">8.3 Résiliation par le Prestataire</strong></p>
+              <p>
+                Le Prestataire peut résilier en cas de manquement grave du Client. 
+                Le remboursement s'effectue au prorata du travail non réalisé.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 9 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 9 - PROTECTION DES DONNÉES (RGPD)</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">9.1 Collecte des données</strong></p>
+              <p>
+                Dans le cadre de la prestation, le Prestataire collecte uniquement 
+                les données nécessaires : coordonnées, informations projet, 
+                contenus fournis par le Client.
+              </p>
+              
+              <p><strong className="text-primary">9.2 Finalité et conservation</strong></p>
+              <p>
+                Ces données servent exclusivement à la réalisation du projet 
+                et au suivi de la relation commerciale. Conservation : 3 ans 
+                après fin de prestation.
+              </p>
+              
+              <p><strong className="text-primary">9.3 Droits du Client</strong></p>
+              <p>
+                Conformément au RGPD, le Client dispose d'un droit d'accès, 
+                rectification, effacement et portabilité. Contact : estebad.liloan@gmail.com
+              </p>
+            </div>
+          </div>
+
+          {/* Article 10 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 10 - DROIT APPLICABLE ET LITIGES</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">10.1 Droit applicable</strong></p>
+              <p>
+                Les présentes CGV sont régies par le droit français. 
+                Tout litige relève de la compétence des tribunaux français.
+              </p>
+              
+              <p><strong className="text-primary">10.2 Médiation</strong></p>
+              <p>
+                Conformément à l'article L.612-1 du Code de la consommation, 
+                le Client peut recourir à la médiation de la consommation. 
+                Médiateur : [À COMPLÉTER - Ex: CNPM - cnpm-mediation-consommation.eu]
+              </p>
+              
+              <p><strong className="text-primary">10.3 Règlement amiable</strong></p>
+              <p>
+                En cas de différend, les parties s'engagent à rechercher 
+                une solution amiable avant tout recours juridictionnel.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 11 */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 11 - ACCEPTATION DES CGV</h2>
+            <div className="space-y-3 text-secondary">
+              <p>
+                La signature du devis vaut acceptation expresse et sans réserve 
+                des présentes Conditions Générales de Vente par le Client.
+              </p>
+              <p>
+                Le Client reconnaît en avoir pris connaissance préalablement 
+                à la signature et renonce à se prévaloir de ses propres 
+                conditions générales d'achat.
+              </p>
+            </div>
+          </div>
+
+          {/* Mentions à personnaliser */}
+          <div className="bg-secondary-olive rounded-lg p-6 mb-6">
+            <h3 className="heading-2 text-lg mb-4 text-brand-primary">📋 MENTIONS À PERSONNALISER AVANT PUBLICATION</h3>
+            <div className="text-sm space-y-2">
+              <p><strong>• SIRET :</strong> À obtenir lors de l'immatriculation</p>
+              <p><strong>• Code APE :</strong> 6201Z (Programmation informatique) ou 7311Z (Publicité)</p>
+              <p><strong>• Siège social :</strong> Votre adresse professionnelle</p>
+              <p><strong>• N° TVA :</strong> Généralement "Non applicable" en micro-entreprise</p>
+              <p><strong>• Médiateur :</strong> CNPM, CMAP ou autre médiateur agréé</p>
+              <p><strong>• Assurance RC Pro :</strong> Ajouter les références si souscrite</p>
             </div>
           </div>
         </section>
 
         {/* Footer */}
         <div className="text-center mt-16 pt-8 border-t border-border-medium">
-          <p className="text-secondary body-small">
-            Dernière mise à jour : {new Date().toLocaleDateString('fr-FR')}
+          <p className="text-secondary body-small mb-4">
+            CGV établies le {new Date().toLocaleDateString('fr-FR')} - Version 1.0
           </p>
-          <Link to="/" className="btn-primary mt-4">
+          <p className="text-secondary body-small mb-4">
+            <strong>⚖️ Important :</strong> Ces CGV sont un modèle de base. 
+            Il est recommandé de les faire valider par un juriste avant utilisation.
+          </p>
+          <Link to="/" className="btn-primary">
             Retour à l'accueil
           </Link>
         </div>
