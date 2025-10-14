@@ -52,14 +52,13 @@ Tél: +33 7 81 21 26 25
         </div>
 
         <div id="cgv-content">
-
           {/* En-tête */}
           <div className="text-center mb-12">
             <h1 className="heading-1 mb-4">CONDITIONS GÉNÉRALES DE VENTE</h1>
             <p className="text-secondary">SHAIN85 - Prestations de création de sites internet</p>
             <p className="text-secondary">En vigueur au {new Date().toLocaleDateString('fr-FR')}</p>
           </div>
-          
+
           {/* Article 1 - Présentation du prestataire */}
           <div className="bg-card rounded-lg p-8 mb-6">
             <h2 className="heading-2 text-lg mb-4">ARTICLE 1 - PRÉSENTATION DU PRESTATAIRE</h2>
@@ -145,242 +144,457 @@ Tél: +33 7 81 21 26 25
             </div>
           </div>
 
-          {/* Article 4 */}
+          {/* Article 4 - Tarifs, facturation et modalités de paiement */}
           <div className="bg-card rounded-lg p-8 mb-6">
             <h2 className="heading-2 text-lg mb-4">ARTICLE 4 - TARIFS, FACTURATION ET MODALITÉS DE PAIEMENT</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">4.1 Tarifs</strong></p>
+              <p><strong className="text-primary">4.1 Tarifs en vigueur</strong></p>
               <div className="bg-page p-4 rounded">
-                <ul className="space-y-1">
+                <p className="font-semibold mb-2">Prestations sites web :</p>
+                <ul className="space-y-1 ml-4">
                   <li>• Site professionnel simple : <strong>500€ TTC</strong></li>
-                  <li>• Site professionnel avec options : <strong>1 000€ TTC</strong></li>
-                  <li>• Mise en page de thèse LaTeX : <strong>100€ TTC</strong></li>
-                  <li>• Thèse avec figures graphiques : <strong>500€ TTC</strong></li>
+                  <li>• Site professionnel avec options avancées : <strong>1 000€ TTC</strong></li>
+                  <li className="text-xs mt-2">→ 2 retouches gratuites incluses</li>
                 </ul>
-                <p className="text-xs mt-2">2 retouches gratuites incluses pour tous les sites web</p>
+                <p className="font-semibold mb-2 mt-4">Prestations LaTeX :</p>
+                <ul className="space-y-1 ml-4">
+                  <li>• Mise en page de thèse ou mémoire : <strong>100€ TTC</strong></li>
+                  <li>• Thèse avec création de figures graphiques : <strong>500€ TTC</strong></li>
+                </ul>
               </div>
               
-              <p><strong className="text-primary">4.2 Modalités de paiement</strong></p>
+              <p><strong className="text-primary">4.2 Modalités de paiement échelonné</strong></p>
+              <p>Le paiement s'effectue selon l'échéancier suivant :</p>
               <ul className="list-disc list-inside ml-4 space-y-1">
-                <li><strong>30% d'acompte</strong> à la signature du devis</li>
-                <li><strong>40% en cours de réalisation</strong> (à la présentation de la maquette)</li>
-                <li><strong>30% solde</strong> à la livraison finale</li>
+                <li><strong>30% d'acompte</strong> à la signature du devis (commande ferme)</li>
+                <li><strong>40% en cours de réalisation</strong> à la présentation de la maquette/version de travail</li>
+                <li><strong>30% solde</strong> à la livraison finale et mise en ligne</li>
               </ul>
               
-              <p><strong className="text-primary">4.3 Moyens de paiement</strong></p>
+              <p><strong className="text-primary">4.3 Moyens de paiement acceptés</strong></p>
               <p>
-                Paiement par virement bancaire ou carte bancaire en ligne. 
-                Délai de règlement : 30 jours à réception de facture.
+                Paiement par virement bancaire, chèque ou carte bancaire en ligne (solution sécurisée). 
+                Les coordonnées bancaires sont communiquées avec la facture. 
+                Délai de règlement : 30 jours calendaires à réception de facture.
               </p>
               
-              <p><strong className="text-primary">4.4 Retard de paiement</strong></p>
+              <p><strong className="text-primary">4.4 Défaut de paiement</strong></p>
               <p>
-                Conformément aux articles L.441-3 et L.441-10 du Code de commerce, 
-                tout retard de paiement entraîne l'exigibilité d'intérêts de retard 
-                au taux de 3 fois le taux légal, ainsi qu'une indemnité forfaitaire 
-                de recouvrement de 40€.
+                Conformément aux articles L.441-3 et L.441-10 du Code de commerce, tout retard 
+                de paiement entraîne de plein droit l'exigibilité d'intérêts de retard calculés 
+                au taux de 3 fois le taux d'intérêt légal, ainsi qu'une indemnité forfaitaire 
+                de recouvrement de 40€ minimum. Le Prestataire se réserve le droit de suspendre 
+                les prestations en cours jusqu'à régularisation complète.
               </p>
             </div>
           </div>
 
-          {/* Article 5 */}
+          {/* Article 5 - Délais de réalisation et obligations du client */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 5 - DÉLAIS ET OBLIGATIONS DU CLIENT</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 5 - DÉLAIS DE RÉALISATION ET OBLIGATIONS DU CLIENT</h2>
             <div className="space-y-3 text-secondary">
               <p><strong className="text-primary">5.1 Délais de réalisation</strong></p>
               <p>
-                Les délais sont indicatifs et courent à compter de la réception de l'acompte 
-                et de tous les éléments nécessaires fournis par le Client.
+                Les délais de réalisation sont mentionnés dans le devis et sont donnés à titre 
+                indicatif. Ils courent à compter de la réception de l'acompte et de tous les 
+                éléments nécessaires à l'exécution de la prestation fournis par le Client.
               </p>
               
-              <p><strong className="text-primary">5.2 Obligations du Client</strong></p>
+              <p><strong className="text-primary">5.2 Obligations de livraison de contenus par le Client</strong></p>
               <p>Le Client s'engage à fournir dans les meilleurs délais :</p>
               <ul className="list-disc list-inside ml-4 space-y-1">
-                <li>Tous les contenus (textes, images, vidéos)</li>
-                <li>Les accès nécessaires (hébergement, domaine)</li>
-                <li>Les validations aux étapes définies</li>
-                <li>Sa collaboration active tout au long du projet</li>
+                <li>Tous les textes définitifs (rédigés, relus et validés)</li>
+                <li>Les images, logos, vidéos en haute définition et libres de droits</li>
+                <li>Les accès nécessaires (hébergement, nom de domaine, comptes tiers)</li>
+                <li>Les éléments de charte graphique (couleurs, polices, références)</li>
+                <li>Tout autre document ou information nécessaire à la réalisation</li>
               </ul>
               
-              <p><strong className="text-primary">5.3 Suspension pour défaut du Client</strong></p>
+              <p><strong className="text-primary">5.3 Obligations de validation par le Client</strong></p>
               <p>
-                Tout retard ou défaut de fourniture d'éléments par le Client 
-                suspend automatiquement les délais sans mise en demeure préalable.
+                Le Client s'engage à valider chaque étape dans un délai de 8 jours ouvrés 
+                suivant la présentation. Passé ce délai, les éléments présentés sont 
+                considérés comme tacitement acceptés.
+              </p>
+              
+              <p><strong className="text-primary">5.4 Suspension pour défaut du Client</strong></p>
+              <p>
+                Tout retard dans la fourniture d'éléments par le Client ou dans les validations 
+                suspend automatiquement les délais contractuels sans mise en demeure préalable. 
+                Les nouveaux délais sont recalculés à partir de la réception complète des éléments 
+                ou de la validation en retard.
               </p>
             </div>
           </div>
 
-          {/* Article 6 */}
+          {/* Article 6 - Propriété intellectuelle */}
           <div className="bg-card rounded-lg p-8 mb-6">
             <h2 className="heading-2 text-lg mb-4">ARTICLE 6 - PROPRIÉTÉ INTELLECTUELLE</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">6.1 Transfert de propriété</strong></p>
+              <p><strong className="text-primary">6.1 Transfert de propriété après paiement intégral</strong></p>
               <p>
-                Le Client devient propriétaire du site web et de ses contenus 
-                après paiement intégral du prix. Jusqu'à ce paiement, 
-                le Prestataire conserve l'entière propriété de ses créations.
+                Le Client devient propriétaire du site web livré et de l'ensemble des éléments 
+                créés spécifiquement pour son projet (design, mise en page, contenus adaptés) 
+                après paiement intégral du prix convenu. Jusqu'à ce paiement complet, le 
+                Prestataire conserve l'entière propriété intellectuelle de ses créations.
               </p>
               
-              <p><strong className="text-primary">6.2 Code source et outils</strong></p>
+              <p><strong className="text-primary">6.2 Outils techniques et code source</strong></p>
               <p>
-                Le code source, frameworks, plugins et outils techniques 
-                développés ou utilisés restent la propriété du Prestataire, 
-                sauf accord contraire écrit.
+                Les frameworks, CMS, plugins, librairies et outils techniques utilisés demeurent 
+                la propriété de leurs auteurs respectifs. Le code source spécifiquement développé 
+                devient propriété du Client après paiement intégral, sauf stipulation contraire 
+                dans le devis.
               </p>
               
-              <p><strong className="text-primary">6.3 Droit de référence</strong></p>
+              <p><strong className="text-primary">6.3 Contenus fournis par le Client</strong></p>
               <p>
-                Le Prestataire se réserve le droit de mentionner la réalisation 
-                dans ses références commerciales et d'inclure un lien discret 
-                vers son site dans le pied de page.
+                Le Client garantit être propriétaire de tous les contenus fournis (textes, images, 
+                vidéos) ou disposer des autorisations nécessaires pour leur utilisation. Il s'engage 
+                à dégager le Prestataire de toute responsabilité en cas de réclamation de tiers.
+              </p>
+              
+              <p><strong className="text-primary">6.4 Droit de référence</strong></p>
+              <p>
+                Sauf opposition expresse et écrite du Client, le Prestataire se réserve le droit 
+                de mentionner la réalisation dans ses références commerciales et d'inclure un 
+                lien discret vers son site dans le pied de page ou les mentions légales.
               </p>
             </div>
           </div>
 
-          {/* Article 7 */}
+          {/* Article 7 - Responsabilité et limitation de responsabilité */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 7 - RESPONSABILITÉ ET GARANTIES</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 7 - RESPONSABILITÉ ET LIMITATION DE RESPONSABILITÉ</h2>
             <div className="space-y-3 text-secondary">
               <p><strong className="text-primary">7.1 Obligations du Prestataire</strong></p>
               <p>
-                Le Prestataire s'engage à livrer un travail conforme aux spécifications 
-                du devis et aux règles de l'art. Il garantit le fonctionnement 
-                du site pendant 30 jours après livraison.
+                Le Prestataire s'engage à réaliser les prestations avec tout le soin et la 
+                diligence requis par les règles de l'art et la déontologie professionnelle. 
+                Il garantit la conformité des livrables aux spécifications du devis signé.
               </p>
               
-              <p><strong className="text-primary">7.2 Limitation de responsabilité</strong></p>
+              <p><strong className="text-primary">7.2 Garantie de bon fonctionnement</strong></p>
               <p>
-                La responsabilité du Prestataire est limitée au montant du contrat. 
-                Il ne peut être tenu responsable des dommages indirects, 
-                perte d'exploitation, manque à gagner ou perte de données.
+                Le Prestataire garantit le bon fonctionnement du site livré pendant une durée 
+                de 30 jours calendaires suivant la mise en ligne. Cette garantie couvre 
+                uniquement les dysfonctionnements dus à des défauts de conception ou de 
+                programmation, à l'exclusion des modifications apportées par le Client ou des tiers.
               </p>
               
-              <p><strong className="text-primary">7.3 Force majeure</strong></p>
+              <p><strong className="text-primary">7.3 Limitation de responsabilité</strong></p>
               <p>
-                Sont considérés comme cas de force majeure les événements 
-                imprévisibles et irrésistibles au sens de l'article 1218 du Code civil.
+                La responsabilité du Prestataire ne peut être recherchée qu'en cas de faute 
+                prouvée et est expressément limitée au montant total du contrat. En aucun cas, 
+                le Prestataire ne pourra être tenu responsable des dommages indirects tels que 
+                perte d'exploitation, manque à gagner, perte de clientèle, perte de données, 
+                ou trouble commercial.
+              </p>
+              
+              <p><strong className="text-primary">7.4 Exclusions de garantie</strong></p>
+              <p>
+                Sont exclus de la garantie les dysfonctionnements résultant de : modifications 
+                du site par le Client ou un tiers, changement d'hébergement, attaques externes, 
+                virus, utilisation non conforme, défaillance du matériel ou des logiciels tiers.
               </p>
             </div>
           </div>
 
-          {/* Article 8 */}
+          {/* Article 8 - Maintenance et hébergement */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 8 - RÉSILIATION ET RÉTRACTATION</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 8 - MAINTENANCE ET HÉBERGEMENT</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">8.1 Droit de rétractation</strong></p>
+              <p><strong className="text-primary">8.1 Maintenance incluse</strong></p>
               <p>
-                Conformément à l'article L.221-28 du Code de la consommation, 
-                les prestations de services sur mesure ne bénéficient pas 
-                du droit de rétractation de 14 jours.
+                Une maintenance corrective gratuite de 30 jours est incluse dans toutes les 
+                prestations, couvrant la correction des bugs et dysfonctionnements liés à 
+                la réalisation initiale.
               </p>
               
-              <p><strong className="text-primary">8.2 Résiliation par le Client</strong></p>
+              <p><strong className="text-primary">8.2 Maintenance évolutive optionnelle</strong></p>
               <p>
-                En cas de résiliation anticipée par le Client, les sommes versées 
-                restent acquises au Prestataire à titre de dédommagement.
+                La maintenance évolutive (mises à jour, ajout de fonctionnalités, modifications 
+                de contenu) peut être proposée en option sous forme d'abonnement mensuel ou 
+                d'interventions ponctuelles facturées au tarif horaire en vigueur.
               </p>
               
-              <p><strong className="text-primary">8.3 Résiliation par le Prestataire</strong></p>
+              <p><strong className="text-primary">8.3 Hébergement</strong></p>
               <p>
-                Le Prestataire peut résilier en cas de manquement grave du Client. 
-                Le remboursement s'effectue au prorata du travail non réalisé.
+                L'hébergement du site n'est pas inclus dans les prestations de création, 
+                sauf mention contraire dans le devis. Le Client reste libre du choix de son 
+                hébergeur. Le Prestataire peut proposer des solutions d'hébergement partenaires 
+                en option.
+              </p>
+              
+              <p><strong className="text-primary">8.4 Sauvegarde des données</strong></p>
+              <p>
+                Il appartient au Client de mettre en place une politique de sauvegarde 
+                appropriée. Le Prestataire ne saurait être tenu responsable de la perte 
+                de données non sauvegardées.
               </p>
             </div>
           </div>
 
-          {/* Article 9 */}
+          {/* Article 9 - Droit de rétractation et résiliation anticipée */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 9 - PROTECTION DES DONNÉES (RGPD)</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 9 - DROIT DE RÉTRACTATION ET RÉSILIATION ANTICIPÉE</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">9.1 Collecte des données</strong></p>
+              <p><strong className="text-primary">9.1 Absence de droit de rétractation</strong></p>
               <p>
-                Dans le cadre de la prestation, le Prestataire collecte uniquement 
-                les données nécessaires : coordonnées, informations projet, 
-                contenus fournis par le Client.
+                Conformément à l'article L.221-28 du Code de la consommation, les prestations 
+                de services personnalisées selon les spécifications du Client ne bénéficient 
+                pas du droit de rétractation de 14 jours. La commande devient irrévocable dès 
+                signature du devis et versement de l'acompte.
               </p>
               
-              <p><strong className="text-primary">9.2 Finalité et conservation</strong></p>
+              <p><strong className="text-primary">9.2 Résiliation anticipée par le Client</strong></p>
               <p>
-                Ces données servent exclusivement à la réalisation du projet 
-                et au suivi de la relation commerciale. Conservation : 3 ans 
-                après fin de prestation.
+                Le Client peut résilier le contrat à tout moment en adressant une lettre 
+                recommandée avec accusé de réception. En cas de résiliation anticipée du 
+                fait du Client, les sommes déjà versées restent définitivement acquises 
+                au Prestataire à titre de dédommagement, sans préjudice de tous dommages-intérêts 
+                complémentaires.
               </p>
               
-              <p><strong className="text-primary">9.3 Droits du Client</strong></p>
+              <p><strong className="text-primary">9.3 Résiliation pour manquement du Client</strong></p>
               <p>
-                Conformément au RGPD, le Client dispose d'un droit d'accès, 
-                rectification, effacement et portabilité. Contact : estebad.liloan@gmail.com
+                En cas de manquement grave du Client à ses obligations (non-paiement, 
+                non-fourniture d'éléments, non-validation dans les délais impartis), 
+                le Prestataire peut résilier le contrat de plein droit après mise en 
+                demeure restée infructueuse pendant 8 jours.
+              </p>
+              
+              <p><strong className="text-primary">9.4 Résiliation par le Prestataire</strong></p>
+              <p>
+                En cas de résiliation du fait du Prestataire sans faute du Client, 
+                ce dernier sera remboursé au prorata des prestations non réalisées, 
+                sur présentation des justificatifs du travail effectué.
               </p>
             </div>
           </div>
 
-          {/* Article 10 */}
+          {/* Article 10 - Confidentialité et protection des données (RGPD) */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 10 - DROIT APPLICABLE ET LITIGES</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 10 - CONFIDENTIALITÉ ET PROTECTION DES DONNÉES (RGPD)</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">10.1 Droit applicable</strong></p>
+              <p><strong className="text-primary">10.1 Confidentialité</strong></p>
               <p>
-                Les présentes CGV sont régies par le droit français. 
-                Tout litige relève de la compétence des tribunaux français.
+                Le Prestataire s'engage à garder strictement confidentiels tous les 
+                renseignements et documents de quelque nature que ce soit dont il aura 
+                connaissance dans le cadre de l'exécution du contrat. Cette obligation 
+                subsiste pendant toute la durée du contrat et 5 ans après son terme.
               </p>
               
-              <p><strong className="text-primary">10.2 Médiation</strong></p>
+              <p><strong className="text-primary">10.2 Collecte et traitement des données personnelles</strong></p>
               <p>
-                Conformément à l'article L.612-1 du Code de la consommation, 
-                le Client peut recourir à la médiation de la consommation. 
-                Médiateur : [À COMPLÉTER - Ex: CNPM - cnpm-mediation-consommation.eu]
+                Dans le cadre de la prestation, le Prestataire collecte et traite les 
+                données personnelles strictement nécessaires : coordonnées du Client, 
+                informations projet, contenus fournis. Le traitement est basé sur 
+                l'exécution du contrat (art. 6.1.b du RGPD).
               </p>
               
-              <p><strong className="text-primary">10.3 Règlement amiable</strong></p>
+              <p><strong className="text-primary">10.3 Durée de conservation</strong></p>
               <p>
-                En cas de différend, les parties s'engagent à rechercher 
-                une solution amiable avant tout recours juridictionnel.
+                Les données personnelles sont conservées pendant la durée nécessaire 
+                à l'exécution des prestations et au suivi de la relation commerciale, 
+                puis archivées 3 ans à des fins comptables et juridiques conformément 
+                aux obligations légales.
+              </p>
+              
+              <p><strong className="text-primary">10.4 Droits du Client (RGPD)</strong></p>
+              <p>
+                Le Client dispose des droits d'accès, de rectification, d'effacement, 
+                de limitation du traitement, d'opposition et de portabilité de ses données. 
+                Pour exercer ces droits : estebad.liloan@gmail.com. 
+                Réclamation possible auprès de la CNIL.
               </p>
             </div>
           </div>
 
-          {/* Article 11 */}
+          {/* Article 11 - Force majeure et suspension du contrat */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 11 - ACCEPTATION DES CGV</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 11 - FORCE MAJEURE ET SUSPENSION DU CONTRAT</h2>
             <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">11.1 Définition de la force majeure</strong></p>
               <p>
-                La signature du devis vaut acceptation expresse et sans réserve 
-                des présentes Conditions Générales de Vente par le Client.
+                Sera considéré comme un cas de force majeure ou fortuit, opposable au Client, 
+                tout événement imprévisible, irrésistible et extérieur aux parties empêchant 
+                l'exécution normale du contrat, conformément à la définition donnée par 
+                l'article 1218 du Code civil et par la jurisprudence des cours et tribunaux français.
               </p>
+              
+              <p><strong className="text-primary">11.2 Événements de force majeure</strong></p>
               <p>
-                Le Client reconnaît en avoir pris connaissance préalablement 
-                à la signature et renonce à se prévaloir de ses propres 
-                conditions générales d'achat.
+                Sont notamment considérés comme cas de force majeure : catastrophes naturelles, 
+                incendies, grèves totales ou partielles, épidémies, pandémies, guerres, 
+                émeutes, défaillance des réseaux de télécommunication ou d'électricité, 
+                cyberattaques majeures, et tout autre événement échappant au contrôle raisonnable 
+                du Prestataire.
+              </p>
+              
+              <p><strong className="text-primary">11.3 Conséquences</strong></p>
+              <p>
+                La partie empêchée par un cas de force majeure en avertit immédiatement l'autre 
+                partie. L'exécution des obligations est suspendue pendant la durée de l'empêchement. 
+                Si l'empêchement dure plus de 2 mois, le contrat pourra être résilié de plein 
+                droit par l'une ou l'autre des parties sans indemnité.
               </p>
             </div>
           </div>
 
-          {/* Mentions à personnaliser */}
-          <div className="bg-secondary-olive rounded-lg p-6 mb-6">
-            <h3 className="heading-2 text-lg mb-4 text-brand-primary">📋 MENTIONS À PERSONNALISER AVANT PUBLICATION</h3>
-            <div className="text-sm space-y-2">
-              <p><strong>• SIRET :</strong> À obtenir lors de l'immatriculation</p>
-              <p><strong>• Code APE :</strong> 6201Z (Programmation informatique) ou 7311Z (Publicité)</p>
-              <p><strong>• Siège social :</strong> Votre adresse professionnelle</p>
-              <p><strong>• N° TVA :</strong> Généralement "Non applicable" en micro-entreprise</p>
-              <p><strong>• Médiateur :</strong> CNPM, CMAP ou autre médiateur agréé</p>
-              <p><strong>• Assurance RC Pro :</strong> Ajouter les références si souscrite</p>
+          {/* Article 12 - Droit applicable et juridiction compétente */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 12 - DROIT APPLICABLE ET JURIDICTION COMPÉTENTE (FRANCE)</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">12.1 Droit applicable</strong></p>
+              <p>
+                Les présentes conditions générales de vente sont régies et interprétées 
+                conformément au droit français, et notamment aux dispositions du Code civil, 
+                du Code de commerce et du Code de la consommation.
+              </p>
+              
+              <p><strong className="text-primary">12.2 Langue contractuelle</strong></p>
+              <p>
+                Les présentes CGV sont rédigées en langue française. Dans l'hypothèse d'une 
+                traduction en langue étrangère, seule la version française ferait foi en 
+                cas de litige.
+              </p>
+              
+              <p><strong className="text-primary">12.3 Compétence juridictionnelle</strong></p>
+              <p>
+                Tous litiges auxquels les opérations d'achat et de vente pourraient donner 
+                lieu, concernant tant la validité, l'interprétation, l'exécution, la résiliation, 
+                leurs conséquences et leurs suites, seront soumis aux tribunaux compétents 
+                dans le ressort du siège social du Prestataire, sauf dispositions d'ordre 
+                public contraires.
+              </p>
             </div>
           </div>
-        </section>
+
+          {/* Article 13 - Clause de médiation */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 13 - CLAUSE DE MÉDIATION (CONFORME À LA LOI HAMON)</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">13.1 Médiation de la consommation</strong></p>
+              <p>
+                Conformément aux articles L.612-1 à L.612-5 du Code de la consommation, 
+                le Client consommateur a la possibilité, en cas de contestation, de recourir 
+                à une procédure de médiation conventionnelle ou à tout autre mode alternatif 
+                de règlement des différends.
+              </p>
+              
+              <p><strong className="text-primary">13.2 Médiateur compétent</strong></p>
+              <div className="bg-page p-4 rounded">
+                <p><strong>Médiateur :</strong> [À COMPLÉTER]</p>
+                <p><strong>Exemples de médiateurs agréés :</strong></p>
+                <ul className="list-disc list-inside ml-4 mt-2 space-y-1">
+                  <li>CNPM - Médiation de la Consommation</li>
+                  <li>Site : cnpm-mediation-consommation.eu</li>
+                  <li>Ou CMAP (Centre de Médiation et d'Arbitrage de Paris)</li>
+                </ul>
+              </div>
+              
+              <p><strong className="text-primary">13.3 Conditions de saisine</strong></p>
+              <p>
+                Le Client peut saisir le médiateur dans un délai d'un an à compter de sa 
+                réclamation écrite adressée au Prestataire. La médiation est gratuite pour 
+                le consommateur. Le recours à la médiation n'exclut pas la possibilité 
+                pour les parties de se tourner vers les tribunaux.
+              </p>
+            </div>
+          </div>
+
+          {/* Article 14 - Acceptation expresse des CGV */}
+          <div className="bg-card rounded-lg p-8 mb-6">
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 14 - ACCEPTATION EXPRESSE DES CGV PAR LE CLIENT</h2>
+            <div className="space-y-3 text-secondary">
+              <p><strong className="text-primary">14.1 Prise de connaissance</strong></p>
+              <p>
+                Le Client déclare avoir pris connaissance de l'intégralité des présentes 
+                conditions générales de vente, les comprendre et les accepter sans réserve. 
+                Il reconnaît qu'elles lui ont été présentées préalablement à la signature 
+                du devis et à la passation de commande.
+              </p>
+              
+              <p><strong className="text-primary">14.2 Acceptation par signature du devis</strong></p>
+              <p>
+                La signature du devis par le Client emporte acceptation expresse et sans 
+                réserve de l'intégralité des présentes conditions générales de vente, 
+                qui prévalent sur toutes conditions générales d'achat ou autres conditions 
+                invoquées par le Client.
+              </p>
+              
+              <p><strong className="text-primary">14.3 Opposabilité</strong></p>
+              <p>
+                Les présentes CGV sont pleinement opposables au Client qui ne pourra 
+                prétendre ne pas en avoir eu connaissance, notamment en invoquant 
+                l'absence de remise d'un exemplaire papier.
+              </p>
+              
+              <p><strong className="text-primary">14.4 Mise à jour</strong></p>
+              <p>
+                Le Prestataire se réserve le droit de modifier à tout moment les présentes 
+                CGV. Les modifications ne s'appliqueront qu'aux contrats conclus 
+                postérieurement à leur mise en ligne.
+              </p>
+            </div>
+          </div>
+
+          {/* Informations de personnalisation */}
+          <div className="bg-secondary-olive rounded-lg p-8 mb-6">
+            <h3 className="heading-2 text-lg mb-4 text-brand-primary">🔧 ZONES À PERSONNALISER OBLIGATOIREMENT</h3>
+            <div className="text-sm space-y-3 text-primary">
+              <div>
+                <strong>1. Immatriculation (Article 1) :</strong>
+                <ul className="list-disc list-inside ml-4 mt-1 space-y-1">
+                  <li>SIRET : À obtenir lors de la déclaration d'activité</li>
+                  <li>Code APE : 6201Z (Programmation) ou 7311Z (Activités de publicité)</li>
+                  <li>Adresse du siège social</li>
+                </ul>
+              </div>
+              
+              <div>
+                <strong>2. Médiateur (Article 13) :</strong>
+                <ul className="list-disc list-inside ml-4 mt-1">
+                  <li>Choisir et contractualiser avec un médiateur agréé CECMC</li>
+                  <li>Exemple : CNPM, CMAP, Médiateur du e-commerce (FEVAD)</li>
+                </ul>
+              </div>
+              
+              <div>
+                <strong>3. Optionnel mais recommandé :</strong>
+                <ul className="list-disc list-inside ml-4 mt-1">
+                  <li>Assurance Responsabilité Civile Professionnelle</li>
+                  <li>Conditions spécifiques selon votre secteur d'activité</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
 
         {/* Footer */}
         <div className="text-center mt-16 pt-8 border-t border-border-medium">
           <p className="text-secondary body-small mb-4">
-            CGV établies le {new Date().toLocaleDateString('fr-FR')} - Version 1.0
+            <strong>Conditions Générales de Vente - Shain85</strong><br />
+            Version 1.0 - En vigueur au {new Date().toLocaleDateString('fr-FR')}
           </p>
-          <p className="text-secondary body-small mb-4">
-            <strong>⚖️ Important :</strong> Ces CGV sont un modèle de base. 
-            Il est recommandé de les faire valider par un juriste avant utilisation.
+          <p className="text-secondary body-small mb-6">
+            <strong>⚖️ Avertissement juridique :</strong> Ces CGV constituent un modèle professionnel. 
+            Il est fortement recommandé de les faire réviser par un juriste spécialisé avant 
+            utilisation commerciale, afin de les adapter à votre situation spécifique.
           </p>
-          <Link to="/" className="btn-primary">
-            Retour à l'accueil
-          </Link>
+          <div className="flex justify-center space-x-4">
+            <button 
+              onClick={generatePDF}
+              className="btn-primary"
+            >
+              <Download className="w-4 h-4 mr-2" />
+              Télécharger PDF
+            </button>
+            <Link to="/" className="btn-secondary">
+              Retour à l'accueil
+            </Link>
+          </div>
         </div>
       </div>
     </div>
