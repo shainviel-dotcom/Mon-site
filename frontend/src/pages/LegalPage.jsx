@@ -147,7 +147,7 @@ Tél: +33 7 81 21 26 25
 
           {/* Article 4 */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 4 - TARIFS ET MODALITÉS DE PAIEMENT</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 4 - TARIFS, FACTURATION ET MODALITÉS DE PAIEMENT</h2>
             <div className="space-y-3 text-secondary">
               <p><strong className="text-primary">4.1 Tarifs</strong></p>
               <div className="bg-page p-4 rounded">
