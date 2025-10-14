@@ -82,25 +82,30 @@ Tél: +33 7 81 21 26 25
             </div>
           </div>
 
-          {/* Article 2 */}
+          {/* Article 2 - Objet du contrat et champ d'application */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 2 - OBJET ET CHAMP D'APPLICATION</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 2 - OBJET DU CONTRAT ET CHAMP D'APPLICATION DES CGV</h2>
             <div className="space-y-3 text-secondary">
               <p>
                 Les présentes Conditions Générales de Vente (CGV) régissent exclusivement les relations 
-                contractuelles entre le Prestataire et ses clients (ci-après <strong>« Le Client »</strong>) 
-                dans le cadre de prestations de :
+                contractuelles entre le Prestataire et ses Clients dans le cadre des prestations suivantes :
               </p>
-              <ul className="list-disc list-inside ml-4 space-y-1">
-                <li>Conception et création de sites internet</li>
-                <li>Refonte et mise à jour de sites existants</li>
-                <li>Mise en page de documents LaTeX (thèses, mémoires)</li>
+              <ul className="list-disc list-inside ml-4 space-y-2">
+                <li>Conception, création et développement de sites internet</li>
+                <li>Refonte et mise à jour de sites web existants</li>
+                <li>Mise en page professionnelle de documents LaTeX</li>
                 <li>Création de templates LaTeX personnalisés</li>
-                <li>Maintenance et hébergement web (en option)</li>
+                <li>Formation et conseil en développement web (en option)</li>
+                <li>Services de maintenance et hébergement (en option)</li>
               </ul>
               <p>
-                Toute commande implique l'acceptation pleine et entière des présentes CGV, 
-                conformément aux articles L.441-1 et suivants du Code de commerce.
+                Ces CGV s'appliquent à toutes les ventes de prestations effectuées par le Prestataire, 
+                à l'exclusion de toute autre condition. Elles sont régies par les articles L.441-1 et 
+                suivants du Code de commerce.
+              </p>
+              <p>
+                Le Client reconnaît avoir pris connaissance de ces CGV avant la signature de tout devis 
+                et renonce à se prévaloir de ses propres conditions générales d'achat.
               </p>
             </div>
           </div>
