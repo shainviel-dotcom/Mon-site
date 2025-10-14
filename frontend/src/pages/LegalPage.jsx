@@ -53,12 +53,11 @@ Tél: +33 7 81 21 26 25
 
         <div id="cgv-content">
 
-        {/* CGV */}
-        <section className="mb-16">
-          <h1 className="heading-1 mb-8 text-center">CONDITIONS GÉNÉRALES DE VENTE</h1>
-          <div className="text-center mb-8">
+          {/* En-tête */}
+          <div className="text-center mb-12">
+            <h1 className="heading-1 mb-4">CONDITIONS GÉNÉRALES DE VENTE</h1>
+            <p className="text-secondary">SHAIN85 - Prestations de création de sites internet</p>
             <p className="text-secondary">En vigueur au {new Date().toLocaleDateString('fr-FR')}</p>
-            <p className="text-secondary">Shain85 - Prestations de création de sites internet</p>
           </div>
           
           {/* Article 1 */}
