@@ -1,16 +1,57 @@
 import React from 'react';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Download } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { toast } from 'sonner';
 
 const LegalPage = () => {
+  
+  const generatePDF = () => {
+    // Get the CGV content
+    const content = document.getElementById('cgv-content').innerText;
+    
+    // Create downloadable PDF content
+    const pdfContent = `
+CONDITIONS GÉNÉRALES DE VENTE - SHAIN85
+
+${content}
+
+---
+Document généré le ${new Date().toLocaleDateString('fr-FR')}
+Shain85 - Prestations de création de sites internet
+Email: estebad.liloan@gmail.com
+Tél: +33 7 81 21 26 25
+    `;
+    
+    const blob = new Blob([pdfContent], { type: 'text/plain;charset=utf-8' });
+    const url = window.URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `CGV_Shain85_${new Date().getFullYear()}.txt`;
+    a.click();
+    window.URL.revokeObjectURL(url);
+    
+    toast.success('CGV téléchargées !');
+  };
+
   return (
     <div className="min-h-screen py-20">
       <div className="container-custom max-w-4xl">
-        {/* Back Navigation */}
-        <Link to="/" className="inline-flex items-center text-primary hover:text-brand-primary mb-8">
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Retour à l'accueil
-        </Link>
+        {/* Back Navigation & Download */}
+        <div className="flex justify-between items-center mb-8">
+          <Link to="/" className="inline-flex items-center text-primary hover:text-brand-primary">
+            <ArrowLeft className="w-4 h-4 mr-2" />
+            Retour à l'accueil
+          </Link>
+          <button 
+            onClick={generatePDF}
+            className="btn-primary"
+          >
+            <Download className="w-4 h-4 mr-2" />
+            Télécharger PDF
+          </button>
+        </div>
+
+        <div id="cgv-content">
 
         {/* CGV */}
         <section className="mb-16">
