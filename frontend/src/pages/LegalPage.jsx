@@ -60,19 +60,25 @@ Tél: +33 7 81 21 26 25
             <p className="text-secondary">En vigueur au {new Date().toLocaleDateString('fr-FR')}</p>
           </div>
           
-          {/* Article 1 */}
+          {/* Article 1 - Présentation du prestataire */}
           <div className="bg-card rounded-lg p-8 mb-6">
             <h2 className="heading-2 text-lg mb-4">ARTICLE 1 - PRÉSENTATION DU PRESTATAIRE</h2>
             <div className="space-y-3 text-secondary">
-              <p><strong className="text-primary">Dénomination sociale :</strong> Shain85</p>
-              <p><strong className="text-primary">Statut juridique :</strong> Auto-entrepreneur (Micro-entreprise)</p>
-              <p><strong className="text-primary">SIRET :</strong> [À COMPLÉTER]</p>
-              <p><strong className="text-primary">Code APE :</strong> [À COMPLÉTER - Ex: 6201Z]</p>
-              <p><strong className="text-primary">Siège social :</strong> [À COMPLÉTER]</p>
-              <p><strong className="text-primary">Email :</strong> estebad.liloan@gmail.com</p>
-              <p><strong className="text-primary">Téléphone :</strong> +33 7 81 21 26 25</p>
-              <p><strong className="text-primary">N° TVA intracommunautaire :</strong> Non applicable (Franchise en base de TVA)</p>
+              <p>
+                Les présentes conditions générales de vente sont conclues entre :
+              </p>
+              <div className="bg-page p-4 rounded">
+                <p><strong className="text-primary">Dénomination sociale :</strong> Shain85</p>
+                <p><strong className="text-primary">Statut juridique :</strong> Auto-entrepreneur (Micro-entreprise)</p>
+                <p><strong className="text-primary">SIRET :</strong> [À COMPLÉTER LORS DE L'IMMATRICULATION]</p>
+                <p><strong className="text-primary">Code APE/NAF :</strong> [À COMPLÉTER - Ex: 6201Z ou 7311Z]</p>
+                <p><strong className="text-primary">Siège social :</strong> [ADRESSE À COMPLÉTER]</p>
+                <p><strong className="text-primary">Email :</strong> estebad.liloan@gmail.com</p>
+                <p><strong className="text-primary">Téléphone :</strong> +33 7 81 21 26 25</p>
+                <p><strong className="text-primary">TVA :</strong> Non applicable (Art. 293 B du CGI - Franchise en base)</p>
+              </div>
               <p>Ci-après dénommé <strong>« Le Prestataire »</strong> ou <strong>« Shain85 »</strong></p>
+              <p>Et toute personne physique ou morale souhaitant procéder à l'acquisition de services proposés, ci-après dénommée <strong>« Le Client »</strong>.</p>
             </div>
           </div>
 
