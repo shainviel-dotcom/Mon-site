@@ -110,32 +110,37 @@ Tél: +33 7 81 21 26 25
             </div>
           </div>
 
-          {/* Article 3 */}
+          {/* Article 3 - Processus de commande et validation du devis */}
           <div className="bg-card rounded-lg p-8 mb-6">
-            <h2 className="heading-2 text-lg mb-4">ARTICLE 3 - PROCESSUS DE COMMANDE ET DEVIS</h2>
+            <h2 className="heading-2 text-lg mb-4">ARTICLE 3 - PROCESSUS DE COMMANDE ET VALIDATION DU DEVIS</h2>
             <div className="space-y-3 text-secondary">
               <p><strong className="text-primary">3.1 Établissement du devis</strong></p>
               <p>
-                Toute prestation fait l'objet d'un devis gratuit établi sur mesure après échange 
-                avec le Client sur ses besoins et spécifications techniques.
+                Toute prestation fait l'objet d'un devis gratuit et sans engagement, établi après 
+                analyse détaillée des besoins exprimés par le Client. Le devis précise la nature 
+                exacte des prestations, leur prix et les délais de réalisation.
               </p>
               
-              <p><strong className="text-primary">3.2 Validité du devis</strong></p>
+              <p><strong className="text-primary">3.2 Validité et acceptation du devis</strong></p>
               <p>
-                Le devis est valable 30 jours à compter de sa date d'émission. 
-                Passé ce délai, les tarifs sont susceptibles d'être révisés.
+                Le devis est valable 30 jours calendaires à compter de sa date d'émission. 
+                Passé ce délai, les prix sont susceptibles d'être révisés. La commande devient 
+                ferme et définitive par la signature du devis par le Client, accompagnée du 
+                versement de l'acompte prévu à l'article 4.
               </p>
               
-              <p><strong className="text-primary">3.3 Acceptation et signature</strong></p>
+              <p><strong className="text-primary">3.3 Cahier des charges et spécifications</strong></p>
               <p>
-                La commande est ferme et définitive dès signature du devis par le Client, 
-                accompagnée du versement de l'acompte prévu à l'article 4.
+                Le devis signé fait office de cahier des charges contractuel. Il définit précisément 
+                les prestations à réaliser, les fonctionnalités, les livrables et les conditions 
+                d'exécution. Toute modification ultérieure fera l'objet d'un avenant écrit, 
+                daté, signé et chiffré par les deux parties.
               </p>
               
-              <p><strong className="text-primary">3.4 Cahier des charges</strong></p>
+              <p><strong className="text-primary">3.4 Confirmation de commande</strong></p>
               <p>
-                Le devis signé fait office de cahier des charges. Toute modification ultérieure 
-                fera l'objet d'un avenant chiffré et signé par les deux parties.
+                Le Prestataire confirme la prise en compte de la commande par email dans un 
+                délai de 48 heures ouvrées suivant la réception du devis signé et de l'acompte.
               </p>
             </div>
           </div>
