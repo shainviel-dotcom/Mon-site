@@ -39,16 +39,15 @@ const HomePage = () => {
   const fetchFeaturedContent = async () => {
     try {
       setLoading(true);
-      const [projectsRes, gamesRes, templatesRes] = await Promise.all([
+      const [projectsRes, gamesRes] = await Promise.all([
         axios.get(`${API}/projects`),
-        axios.get(`${API}/games`),
-        axios.get(`${API}/latex-templates`)
+        axios.get(`${API}/games`)
       ]);
 
       setFeaturedContent({
         projects: projectsRes.data.filter(p => p.featured).slice(0, 2),
         games: gamesRes.data.filter(g => g.featured).slice(0, 2),
-        templates: templatesRes.data.filter(t => t.featured).slice(0, 2)
+        templates: []
       });
     } catch (error) {
       console.error('Failed to fetch featured content:', error);
