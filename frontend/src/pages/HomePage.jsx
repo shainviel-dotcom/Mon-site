@@ -20,12 +20,6 @@ const HomePage = () => {
       title: "Sites Web",
       description: "Création de sites web professionnels modernes et responsives",
       link: "/workdesign"
-    },
-    {
-      icon: <FileText className="w-8 h-8" />,
-      title: "LaTeX & Thèses",
-      description: "Mise en page de thèses et création de templates LaTeX",
-      link: "/latex"
     }
   ];
 
