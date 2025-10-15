@@ -70,8 +70,8 @@ const HomePage = () => {
               J'en ai marre des sites naze
             </h1>
             <p className="body-large mb-8 max-w-2xl mx-auto">
-              Je propose aux professionnels qu'ils se confient à moi pour créer des <strong>sites web modernes</strong>, 
-              des <strong>jeux vidéos</strong> et des <strong>documents LaTeX</strong> de qualité professionnelle.
+              Je propose aux professionnels qu'ils se confient à moi pour créer des <strong>sites web modernes</strong> 
+              et des <strong>jeux vidéos</strong> de qualité professionnelle.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/contact" className="btn-primary" title="Commencer votre projet web">
