@@ -357,58 +357,7 @@ const AdminPage = () => {
           </div>
         )}
 
-        {/* Templates Tab */}
-        {activeTab === 'templates' && (
-          <div className="space-y-6">
-            <div className="flex justify-between items-center">
-              <h2 className="heading-2">Gestion des Templates LaTeX</h2>
-              <button 
-                onClick={() => openModal('template')}
-                className="btn-primary"
-              >
-                <Plus className="w-4 h-4 mr-2" />
-                Nouveau Template
-              </button>
-            </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {templates.map(template => (
-                <div key={template.id} className="portfolio-card">
-                  <img 
-                    src={template.image_url} 
-                    alt={template.title}
-                    className="w-full h-40 object-cover"
-                  />
-                  <div className="p-4">
-                    <div className="flex justify-between items-start mb-2">
-                      <h3 className="font-semibold text-primary">{template.title}</h3>
-                      <div className="flex items-center space-x-2">
-                        {template.featured && <span className="text-xs bg-brand-primary text-text-inverse px-2 py-1 rounded">★</span>}
-                        <span className="text-xs text-secondary">{template.downloads} dl</span>
-                      </div>
-                    </div>
-                    <p className="text-secondary text-sm mb-3">{template.description}</p>
-                    <div className="flex space-x-2">
-                      <button 
-                        onClick={() => openModal('template', template)}
-                        className="btn-secondary flex-1"
-                      >
-                        <Edit2 className="w-3 h-3 mr-1" />
-                        Modifier
-                      </button>
-                      <button 
-                        onClick={() => deleteItem('latex-template', template.id)}
-                        className="btn-secondary text-red-400 border-red-400 hover:bg-red-400"
-                      >
-                        <Trash2 className="w-3 h-3" />
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+        {/* Templates Tab - Removed */}
 
         {/* Contacts Tab */}
         {activeTab === 'contacts' && (
