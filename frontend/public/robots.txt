@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Autoriser l'indexation de toutes les pages publiques
+Allow: /workdesign
+Allow: /jeux  
+Allow: /latex
+Allow: /contact
+
+# Bloquer l'interface admin
+Disallow: /admin-secret-shain85
+
+# Sitemap
+Sitemap: https://shain85.fr/sitemap.xml

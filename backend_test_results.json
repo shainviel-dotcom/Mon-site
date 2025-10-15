@@ -1,0 +1,128 @@
+[
+  {
+    "test": "Health Check",
+    "success": true,
+    "message": "API is healthy - healthy",
+    "timestamp": "2025-09-30T15:54:52.961432"
+  },
+  {
+    "test": "Contact Form Submission",
+    "success": true,
+    "message": "Contact created with ID: 1be7bf9b-7c4c-478d-ae4a-1d010e1a33a9",
+    "timestamp": "2025-09-30T15:54:53.037450"
+  },
+  {
+    "test": "Contact Storage Verification",
+    "success": true,
+    "message": "Contact found in database",
+    "timestamp": "2025-09-30T15:54:53.075813"
+  },
+  {
+    "test": "Projects GET (Initial)",
+    "success": true,
+    "message": "Retrieved 3 projects",
+    "timestamp": "2025-09-30T15:54:53.117059"
+  },
+  {
+    "test": "Projects POST",
+    "success": true,
+    "message": "Project created with ID: 8a68eb69-ae5d-4f0c-ac47-fa02b65b9076",
+    "timestamp": "2025-09-30T15:54:53.153288"
+  },
+  {
+    "test": "Projects GET by ID",
+    "success": true,
+    "message": "Retrieved project: Site Web Restaurant Le Gourmet",
+    "timestamp": "2025-09-30T15:54:53.191936"
+  },
+  {
+    "test": "Projects PUT",
+    "success": true,
+    "message": "Project updated successfully",
+    "timestamp": "2025-09-30T15:54:53.233449"
+  },
+  {
+    "test": "Projects DELETE",
+    "success": true,
+    "message": "Project deleted successfully",
+    "timestamp": "2025-09-30T15:54:53.268217"
+  },
+  {
+    "test": "Projects DELETE Verification",
+    "success": true,
+    "message": "Project not found after deletion",
+    "timestamp": "2025-09-30T15:54:53.308035"
+  },
+  {
+    "test": "Games GET",
+    "success": true,
+    "message": "Retrieved 3 games",
+    "timestamp": "2025-09-30T15:54:53.345011"
+  },
+  {
+    "test": "Games POST",
+    "success": true,
+    "message": "Game created with ID: 3faf47d0-e4c0-4b3a-a34d-b3b716bad21f",
+    "timestamp": "2025-09-30T15:54:53.390181"
+  },
+  {
+    "test": "Games GET by ID",
+    "success": true,
+    "message": "Retrieved game: Aventure Mystique",
+    "timestamp": "2025-09-30T15:54:53.426670"
+  },
+  {
+    "test": "Games PUT",
+    "success": true,
+    "message": "Game updated successfully",
+    "timestamp": "2025-09-30T15:54:53.463443"
+  },
+  {
+    "test": "Games DELETE",
+    "success": true,
+    "message": "Game deleted successfully",
+    "timestamp": "2025-09-30T15:54:53.502807"
+  },
+  {
+    "test": "LaTeX Templates GET",
+    "success": true,
+    "message": "Retrieved 3 templates",
+    "timestamp": "2025-09-30T15:54:53.542599"
+  },
+  {
+    "test": "LaTeX Templates POST",
+    "success": true,
+    "message": "Template created with ID: da6afb66-d60d-43e7-8a90-4d05dfd827d1",
+    "timestamp": "2025-09-30T15:54:53.581946"
+  },
+  {
+    "test": "LaTeX Template Download Tracking",
+    "success": true,
+    "message": "Download tracked successfully",
+    "timestamp": "2025-09-30T15:54:53.617808"
+  },
+  {
+    "test": "Download Count Verification",
+    "success": true,
+    "message": "Download count incremented correctly",
+    "timestamp": "2025-09-30T15:54:53.657107"
+  },
+  {
+    "test": "LaTeX Templates PUT",
+    "success": true,
+    "message": "Template updated successfully",
+    "timestamp": "2025-09-30T15:54:53.694590"
+  },
+  {
+    "test": "LaTeX Templates DELETE",
+    "success": true,
+    "message": "Template deleted successfully",
+    "timestamp": "2025-09-30T15:54:53.730071"
+  },
+  {
+    "test": "Admin Dashboard",
+    "success": true,
+    "message": "Stats retrieved: {'total_contacts': 1, 'new_contacts': 1, 'total_projects': 3, 'total_games': 3, 'total_templates': 3, 'template_downloads': 144}",
+    "timestamp": "2025-09-30T15:54:53.768732"
+  }
+]
