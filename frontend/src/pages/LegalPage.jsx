@@ -92,8 +92,7 @@ Tél: +33 7 81 21 26 25
               <ul className="list-disc list-inside ml-4 space-y-2">
                 <li>Conception, création et développement de sites internet</li>
                 <li>Refonte et mise à jour de sites web existants</li>
-                <li>Mise en page professionnelle de documents LaTeX</li>
-                <li>Création de templates LaTeX personnalisés</li>
+                <li>Développement de jeux vidéos</li>
                 <li>Formation et conseil en développement web (en option)</li>
                 <li>Services de maintenance et hébergement (en option)</li>
               </ul>
