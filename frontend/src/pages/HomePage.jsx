@@ -169,30 +169,7 @@ const HomePage = () => {
                 </div>
               ))}
 
-              {/* Featured Templates */}
-              {featuredContent.templates.map((template) => (
-                <div key={`template-${template.id}`} className="portfolio-card fade-in-up">
-                  <div className="relative overflow-hidden">
-                    <img
-                      src={template.image_url}
-                      alt={template.title}
-                      className="w-full h-40 object-cover"
-                    />
-                    <div className="absolute top-2 right-2">
-                      <span className="px-2 py-1 bg-secondary-yellow text-text-inverse rounded text-xs font-semibold">
-                        LaTeX
-                      </span>
-                    </div>
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-semibold text-primary mb-2">{template.title}</h3>
-                    <p className="text-secondary text-sm mb-3">{template.description}</p>
-                    <Link to="/latex" className="text-primary text-sm hover:underline">
-                      Voir les templates →
-                    </Link>
-                  </div>
-                </div>
-              ))}
+              {/* Featured Templates section removed */}
             </div>
           </div>
         </section>
