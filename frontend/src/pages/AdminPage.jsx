@@ -45,18 +45,17 @@ const AdminPage = () => {
   const fetchData = async () => {
     try {
       setLoading(true);
-      const [statsRes, projectsRes, gamesRes, templatesRes, contactsRes] = await Promise.all([
+      const [statsRes, projectsRes, gamesRes, contactsRes] = await Promise.all([
         axios.get(`${API}/admin/dashboard`),
         axios.get(`${API}/projects`),
         axios.get(`${API}/games`),
-        axios.get(`${API}/latex-templates`),
         axios.get(`${API}/contact`)
       ]);
       
       setStats(statsRes.data);
       setProjects(projectsRes.data);
       setGames(gamesRes.data);
-      setTemplates(templatesRes.data);
+      setTemplates([]);
       setContacts(contactsRes.data);
     } catch (error) {
       toast.error('Erreur lors du chargement des données');
