@@ -225,7 +225,7 @@ const HomePage = () => {
             <strong>Prix fixes</strong> pour tous vos projets web, jeux vidéos et documents LaTeX. 
             Qualité professionnelle garantie avec <strong>2 retouches gratuites</strong> incluses.
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {pricingItems.map((item, index) => (
               <article key={index} className="portfolio-card p-6">
                 <header className="text-center mb-6">
