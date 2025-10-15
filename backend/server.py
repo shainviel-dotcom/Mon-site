@@ -110,38 +110,11 @@ class GameCreate(BaseModel):
     download_url: Optional[str] = None
     featured: bool = False
 
-class LaTeXTemplate(BaseModel):
-    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
-    title: str
-    description: str
-    image_url: str
-    category: str
-    pages: str
-    features: List[str]
-    downloads: int = 0
-    download_url: str
-    preview_url: Optional[str] = None
-    featured: bool = False
-    created_at: datetime = Field(default_factory=datetime.utcnow)
-
-class LaTeXTemplateCreate(BaseModel):
-    title: str
-    description: str
-    image_url: str
-    category: str
-    pages: str
-    features: List[str]
-    download_url: str
-    preview_url: Optional[str] = None
-    featured: bool = False
-
 class DashboardStats(BaseModel):
     total_contacts: int
     new_contacts: int
     total_projects: int
     total_games: int
-    total_templates: int
-    template_downloads: int
 
 
 # Basic Routes
