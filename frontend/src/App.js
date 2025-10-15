@@ -65,15 +65,6 @@ function App() {
                 <Footer />
               </>
             } />
-            <Route path="/latex" element={
-              <>
-                <Header />
-                <main>
-                  <LaTeXPage />
-                </main>
-                <Footer />
-              </>
-            } />
             <Route path="/contact" element={
               <>
                 <Header />
