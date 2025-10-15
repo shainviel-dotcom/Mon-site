@@ -216,7 +216,6 @@ const AdminPage = () => {
             { key: 'dashboard', label: 'Tableau de Bord', icon: <BarChart3 className="w-4 h-4" /> },
             { key: 'projects', label: 'Projets Web', icon: <Edit2 className="w-4 h-4" /> },
             { key: 'games', label: 'Jeux Vidéos', icon: <Plus className="w-4 h-4" /> },
-            { key: 'templates', label: 'Templates LaTeX', icon: <Download className="w-4 h-4" /> },
             { key: 'contacts', label: 'Messages', icon: <Mail className="w-4 h-4" /> }
           ].map(tab => (
             <button
