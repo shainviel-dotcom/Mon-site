@@ -28,12 +28,6 @@ const Footer = () => {
               <Link to="/workdesign" className="block text-secondary hover:text-primary transition-colors">
                 Workdesign
               </Link>
-              <Link to="/jeux" className="block text-secondary hover:text-primary transition-colors">
-                Jeux
-              </Link>
-              <Link to="/latex" className="block text-secondary hover:text-primary transition-colors">
-                LaTeX
-              </Link>
               <Link to="/contact" className="block text-secondary hover:text-primary transition-colors">
                 Contact
               </Link>
