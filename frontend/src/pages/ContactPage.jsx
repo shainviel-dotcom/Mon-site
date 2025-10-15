@@ -296,14 +296,6 @@ ${tvaRate === 0 ? 'TVA non applicable - Article 293 B du CGI' : ''}
                   <span className="text-secondary">Site avec options</span>
                   <span className="text-primary font-semibold">1000€</span>
                 </div>
-                <div className="flex justify-between">
-                  <span className="text-secondary">Mise en page thèse</span>
-                  <span className="text-primary font-semibold">100€</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-secondary">Thèse avec figures</span>
-                  <span className="text-primary font-semibold">500€</span>
-                </div>
               </div>
               <p className="text-xs text-secondary mt-4">
                 * 2 retouches gratuites incluses pour tous les sites web
