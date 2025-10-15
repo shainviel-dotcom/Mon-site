@@ -8,7 +8,6 @@ import Footer from "./components/Footer";
 import HomePage from "./pages/HomePage";
 import WorkdesignPage from "./pages/WorkdesignPage";
 import JeuxPage from "./pages/JeuxPage";
-import LaTeXPage from "./pages/LaTeXPage";
 import ContactPage from "./pages/ContactPage";
 import AdminPage from "./pages/AdminPage";
 import LegalPage from "./pages/LegalPage";
