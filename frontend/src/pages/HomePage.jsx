@@ -192,7 +192,7 @@ const HomePage = () => {
         <div className="container-custom">
           <h2 className="heading-1 text-center mb-12">Tarifs Transparents - Mes Honoraires</h2>
           <p className="text-center body-medium text-secondary mb-12 max-w-3xl mx-auto">
-            <strong>Prix fixes</strong> pour tous vos projets web, jeux vidéos et documents LaTeX. 
+            <strong>Prix fixes</strong> pour tous vos projets web et jeux vidéos. 
             Qualité professionnelle garantie avec <strong>2 retouches gratuites</strong> incluses.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
