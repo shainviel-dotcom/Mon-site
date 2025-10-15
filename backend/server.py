@@ -402,68 +402,19 @@ async def seed_database():
             }
         ]
 
-        # Sample LaTeX templates
-        sample_templates = [
-            {
-                "id": str(uuid.uuid4()),
-                "title": "Thèse de Doctorat - Sciences",
-                "description": "Template complet pour thèse scientifique avec bibliographie automatique",
-                "image_url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
-                "category": "Thèse",
-                "pages": "150+ pages",
-                "features": ["Bibliographie", "Index", "Tables", "Figures"],
-                "downloads": 45,
-                "download_url": "/downloads/these-sciences.zip",
-                "preview_url": "/previews/these-sciences.pdf",
-                "featured": True,
-                "created_at": datetime.utcnow()
-            },
-            {
-                "id": str(uuid.uuid4()),
-                "title": "Mémoire Master - Lettres",
-                "description": "Format adapté aux mémoires en sciences humaines et littéraires",
-                "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop",
-                "category": "Mémoire",
-                "pages": "80+ pages",
-                "features": ["Citations", "Annexes", "Glossaire"],
-                "downloads": 32,
-                "download_url": "/downloads/memoire-lettres.zip",
-                "preview_url": "/previews/memoire-lettres.pdf",
-                "featured": False,
-                "created_at": datetime.utcnow()
-            },
-            {
-                "id": str(uuid.uuid4()),
-                "title": "Rapport de Stage - Entreprise",
-                "description": "Template professionnel pour rapports de stage et projets",
-                "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop",
-                "category": "Rapport",
-                "pages": "50+ pages",
-                "features": ["Graphiques", "Tableaux", "Logo entreprise"],
-                "downloads": 67,
-                "download_url": "/downloads/rapport-stage.zip",
-                "preview_url": "/previews/rapport-stage.pdf",
-                "featured": True,
-                "created_at": datetime.utcnow()
-            }
-        ]
-
         # Clear existing data
         await db.projects.delete_many({})
         await db.games.delete_many({})
-        await db.latex_templates.delete_many({})
 
         # Insert sample data
         await db.projects.insert_many(sample_projects)
         await db.games.insert_many(sample_games)
-        await db.latex_templates.insert_many(sample_templates)
 
         return {
             "message": "Database seeded successfully",
             "inserted": {
                 "projects": len(sample_projects),
-                "games": len(sample_games),
-                "templates": len(sample_templates)
+                "games": len(sample_games)
             }
         }
     except Exception as e:
