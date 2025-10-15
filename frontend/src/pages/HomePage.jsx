@@ -39,16 +39,6 @@ const HomePage = () => {
       title: "Site professionnel avec options",
       price: "1 000€", 
       features: ["Toutes les fonctionnalités du simple", "Animations avancées", "Système de contenu", "2 retouches gratuites"]
-    },
-    {
-      title: "Mise en page de thèse",
-      price: "100€",
-      features: ["Formatage professionnel", "Bibliographie automatique", "Table des matières", "Corrections incluses"]
-    },
-    {
-      title: "Thèse avec figures graphiques",
-      price: "500€",
-      features: ["Tout de la mise en page simple", "Création de figures", "Graphiques personnalisés", "Design avancé"]
     }
   ];
 
