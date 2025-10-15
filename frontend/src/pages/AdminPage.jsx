@@ -250,10 +250,6 @@ const AdminPage = () => {
                 <div className="text-3xl font-bold text-primary mb-2">{stats.total_games}</div>
                 <div className="text-secondary">Jeux Vidéos</div>
               </div>
-              <div className="portfolio-card p-6 text-center">
-                <div className="text-3xl font-bold text-primary mb-2">{stats.template_downloads}</div>
-                <div className="text-secondary">Téléchargements LaTeX</div>
-              </div>
             </div>
           </div>
         )}
