@@ -302,20 +302,12 @@ async def get_dashboard_stats():
         new_contacts = await db.contacts.count_documents({"status": "new"})
         total_projects = await db.projects.count_documents({})
         total_games = await db.games.count_documents({})
-        total_templates = await db.latex_templates.count_documents({})
-        
-        # Sum all template downloads
-        pipeline = [{"$group": {"_id": None, "total": {"$sum": "$downloads"}}}]
-        template_downloads_result = await db.latex_templates.aggregate(pipeline).to_list(1)
-        template_downloads = template_downloads_result[0]["total"] if template_downloads_result else 0
         
         return DashboardStats(
             total_contacts=total_contacts,
             new_contacts=new_contacts,
             total_projects=total_projects,
-            total_games=total_games,
-            total_templates=total_templates,
-            template_downloads=template_downloads
+            total_games=total_games
         )
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Failed to fetch dashboard stats: {str(e)}")
