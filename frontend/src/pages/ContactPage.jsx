@@ -40,9 +40,6 @@ const ContactPage = () => {
   const services = [
     'Site professionnel simple (500€)',
     'Site professionnel avec options (1000€)', 
-    'Mise en page de thèse (100€)',
-    'Thèse avec figures graphiques (500€)',
-    'Template LaTeX personnalisé',
     'Autre'
   ];
 
