@@ -14,7 +14,7 @@ const Footer = () => {
             </h3>
             <p className="text-secondary body-medium mb-4">
               Création de sites web professionnels et jeux vidéos simples. 
-              Mise en page de thèses et templates LaTeX.
+              Solutions web modernes et performantes.
             </p>
           </div>
 
